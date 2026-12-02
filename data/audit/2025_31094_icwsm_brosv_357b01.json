@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2025_31094_icwsm_brosv_357b01",
     "year": 2025,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:24+00:00",
     "normalized_doi": "10.34777/6w61-tn46",
     "doi_resolves": false,
     "n_urls_checked": 2,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:24:56+00:00",
+      "checked_at": "2026-12-02T02:01:18+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:00+00:00",
+      "checked_at": "2026-12-02T02:01:20+00:00",
       "error": null
     }
   ],

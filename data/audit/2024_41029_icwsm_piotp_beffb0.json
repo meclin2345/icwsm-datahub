@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2024_41029_icwsm_piotp_beffb0",
     "year": 2024,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:00:42+00:00",
     "normalized_doi": "10.57967/hf/1572",
     "doi_resolves": true,
     "n_urls_checked": 2,
@@ -19,7 +19,7 @@
     "file_extensions": ".md, .parquet, .pdf",
     "is_restricted": true,
     "files_empty": false,
-    "downloads_total": 5109,
+    "downloads_total": 5218,
     "downloads_unique": null,
     "views_total": null,
     "downloads_metric_source": "Hugging Face (all time)",
@@ -27,8 +27,8 @@
     "datacite_registered": true,
     "datacite_publisher": "Hugging Face",
     "datacite_citations": 0,
-    "hf_likes": 21,
-    "hf_downloads_30d": 43,
+    "hf_likes": 22,
+    "hf_downloads_30d": 99,
     "code_url": "https://github.com/palomapiot/metahate/",
     "code_url_status": "Alive",
     "code_url_alive": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:23:10+00:00",
+      "checked_at": "2026-12-02T02:00:39+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html",
-      "checked_at": "2026-10-29T03:23:11+00:00",
+      "checked_at": "2026-12-02T02:00:39+00:00",
       "error": null
     }
   ],
@@ -84,9 +84,9 @@
     "account_required": false,
     "private": false,
     "disabled": false,
-    "downloads_30d": 43,
-    "downloads_all_time": 5109,
-    "likes": 21,
+    "downloads_30d": 99,
+    "downloads_all_time": 5218,
+    "likes": 22,
     "file_count": 4,
     "file_extensions": [
       ".md",

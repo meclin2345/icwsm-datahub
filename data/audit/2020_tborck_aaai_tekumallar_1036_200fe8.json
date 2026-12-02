@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2020_tborck_aaai_tekumallar_1036_200fe8",
     "year": 2020,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:58:58+00:00",
     "normalized_doi": "10.5281/zenodo.3571328",
     "doi_resolves": true,
     "n_urls_checked": 2,
@@ -19,9 +19,9 @@
     "file_extensions": ".csv",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 313,
-    "downloads_unique": 256,
-    "views_total": 745,
+    "downloads_total": 314,
+    "downloads_unique": 257,
+    "views_total": 758,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -32,10 +32,10 @@
     "code_url": "https://github.com/thepanacealab/InternetArchive-Pharmacovigilance-Tweets",
     "code_url_status": "Alive",
     "code_url_alive": true,
-    "code_stars": null,
-    "code_forks": null,
-    "code_archived": null,
-    "code_last_push": null,
+    "code_stars": 10,
+    "code_forks": 3,
+    "code_archived": false,
+    "code_last_push": "2020-01-31T05:29:47Z",
     "dead_link_in_wayback": null,
     "wayback_snapshot": null
   },
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:46+00:00",
+      "checked_at": "2026-12-02T01:58:55+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:47+00:00",
+      "checked_at": "2026-12-02T01:58:56+00:00",
       "error": null
     }
   ],
@@ -80,21 +80,21 @@
       ".csv"
     ],
     "stats_raw": {
-      "downloads": 313,
-      "unique_downloads": 256,
-      "views": 745,
-      "unique_views": 685,
-      "version_downloads": 313,
-      "version_unique_downloads": 256,
-      "version_unique_views": 683,
-      "version_views": 743
+      "downloads": 314,
+      "unique_downloads": 257,
+      "views": 758,
+      "unique_views": 698,
+      "version_downloads": 314,
+      "version_unique_downloads": 257,
+      "version_unique_views": 696,
+      "version_views": 756
     },
-    "downloads": 313,
-    "unique_downloads": 256,
-    "views": 745,
-    "unique_views": 685,
-    "version_downloads": 313,
-    "version_unique_downloads": 256,
+    "downloads": 314,
+    "unique_downloads": 257,
+    "views": 758,
+    "unique_views": 698,
+    "version_downloads": 314,
+    "version_unique_downloads": 257,
     "publication_date": "2019-12-11"
   },
   "dataverse": {
@@ -107,14 +107,28 @@
     "found": false
   },
   "github_data": {
-    "found": false,
-    "api_status": 403,
-    "repo": "thepanacealab/InternetArchive-Pharmacovigilance-Tweets"
+    "found": true,
+    "repo": "thepanacealab/InternetArchive-Pharmacovigilance-Tweets",
+    "stars": 10,
+    "forks": 3,
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2020-01-31T05:29:47Z",
+    "created_at": "2019-08-15T03:04:30Z",
+    "size_mb": 17.63,
+    "license": null
   },
   "github_code": {
-    "found": false,
-    "api_status": 403,
-    "repo": "thepanacealab/InternetArchive-Pharmacovigilance-Tweets"
+    "found": true,
+    "repo": "thepanacealab/InternetArchive-Pharmacovigilance-Tweets",
+    "stars": 10,
+    "forks": 3,
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2020-01-31T05:29:47Z",
+    "created_at": "2019-08-15T03:04:30Z",
+    "size_mb": 17.63,
+    "license": null
   },
   "datacite": {
     "registered": true,

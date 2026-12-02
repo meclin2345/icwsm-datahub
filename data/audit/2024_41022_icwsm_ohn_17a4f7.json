@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2024_41022_icwsm_ohn_17a4f7",
     "year": 2024,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:00:40+00:00",
     "normalized_doi": "10.5281/zenodo.10514542",
     "doi_resolves": true,
     "n_urls_checked": 3,
@@ -19,9 +19,9 @@
     "file_extensions": ".zip",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 166,
-    "downloads_unique": 164,
-    "views_total": 523,
+    "downloads_total": 167,
+    "downloads_unique": 165,
+    "views_total": 552,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:23:05+00:00",
+      "checked_at": "2026-12-02T02:00:35+00:00",
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:23:06+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "checked_at": "2026-12-02T02:00:36+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:23:07+00:00",
+      "checked_at": "2026-12-02T02:00:36+00:00",
       "error": null
     }
   ],
@@ -93,19 +93,19 @@
       ".zip"
     ],
     "stats_raw": {
-      "downloads": 166,
-      "unique_downloads": 164,
-      "views": 523,
-      "unique_views": 516,
+      "downloads": 167,
+      "unique_downloads": 165,
+      "views": 552,
+      "unique_views": 545,
       "version_downloads": 52,
       "version_unique_downloads": 51,
-      "version_unique_views": 270,
-      "version_views": 275
+      "version_unique_views": 283,
+      "version_views": 288
     },
-    "downloads": 166,
-    "unique_downloads": 164,
-    "views": 523,
-    "unique_views": 516,
+    "downloads": 167,
+    "unique_downloads": 165,
+    "views": 552,
+    "unique_views": 545,
     "version_downloads": 52,
     "version_unique_downloads": 51,
     "publication_date": "2024-03-27"

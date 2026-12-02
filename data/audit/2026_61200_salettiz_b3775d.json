@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61200_salettiz_b3775d",
     "year": 2026,
-    "audited_at": "2026-10-29T09:13:35+00:00",
+    "audited_at": "2026-12-02T02:01:38+00:00",
     "normalized_doi": "10.5281/zenodo.18234750",
     "doi_resolves": true,
     "n_urls_checked": 4,
@@ -19,9 +19,9 @@
     "file_extensions": ".gz",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 47,
-    "downloads_unique": 43,
-    "views_total": 134,
+    "downloads_total": 53,
+    "downloads_unique": 49,
+    "views_total": 151,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-zero",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:10+00:00",
+      "checked_at": "2026-12-02T02:01:32+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:11+00:00",
+      "checked_at": "2026-12-02T02:01:33+00:00",
       "error": null
     },
     {
@@ -76,21 +76,21 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:12+00:00",
+      "checked_at": "2026-12-02T02:01:34+00:00",
       "error": null
     },
     {
       "url": "https://divinwd.dev/datasheet",
-      "resolved_url": null,
-      "http_status": null,
-      "category": "Timeout",
+      "resolved_url": "https://divinwd.dev/datasheet",
+      "http_status": 404,
+      "category": "Dead (404)",
       "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": null,
-      "checked_at": "2026-10-29T09:11:02+00:00",
-      "error": "timeout"
+      "content_type": "text/html",
+      "checked_at": "2026-12-02T02:01:35+00:00",
+      "error": null
     }
   ],
   "zenodo": {
@@ -106,21 +106,21 @@
       ".gz"
     ],
     "stats_raw": {
-      "downloads": 47,
-      "unique_downloads": 43,
-      "views": 134,
-      "unique_views": 117,
-      "version_downloads": 47,
-      "version_unique_downloads": 43,
-      "version_unique_views": 117,
-      "version_views": 134
+      "downloads": 53,
+      "unique_downloads": 49,
+      "views": 151,
+      "unique_views": 134,
+      "version_downloads": 53,
+      "version_unique_downloads": 49,
+      "version_unique_views": 134,
+      "version_views": 151
     },
-    "downloads": 47,
-    "unique_downloads": 43,
-    "views": 134,
-    "unique_views": 117,
-    "version_downloads": 47,
-    "version_unique_downloads": 43,
+    "downloads": 53,
+    "unique_downloads": 49,
+    "views": 151,
+    "unique_views": 134,
+    "version_downloads": 53,
+    "version_unique_downloads": 49,
     "publication_date": "2026-01-15"
   },
   "dataverse": {

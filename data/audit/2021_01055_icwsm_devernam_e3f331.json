@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01055_icwsm_devernam_e3f331",
     "year": 2021,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:18+00:00",
     "normalized_doi": "10.5281/zenodo.4526494",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -19,9 +19,9 @@
     "file_extensions": ".txt",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 4666919,
-    "downloads_unique": 1922349,
-    "views_total": 52715,
+    "downloads_total": 4734620,
+    "downloads_unique": 1990042,
+    "views_total": 53961,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -32,10 +32,10 @@
     "code_url": "https://github.com/DocNow/hydrator",
     "code_url_status": "Alive",
     "code_url_alive": true,
-    "code_stars": null,
-    "code_forks": null,
-    "code_archived": null,
-    "code_last_push": null,
+    "code_stars": 440,
+    "code_forks": 65,
+    "code_archived": false,
+    "code_last_push": "2023-04-18T13:45:33Z",
     "dead_link_in_wayback": null,
     "wayback_snapshot": null
   },
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:56+00:00",
+      "checked_at": "2026-12-02T01:59:14+00:00",
       "error": null
     }
   ],
@@ -67,21 +67,21 @@
       ".txt"
     ],
     "stats_raw": {
-      "downloads": 4666919,
-      "unique_downloads": 1922349,
-      "views": 52715,
-      "unique_views": 50945,
-      "version_downloads": 11297,
-      "version_unique_downloads": 11050,
-      "version_unique_views": 4788,
-      "version_views": 4925
+      "downloads": 4734620,
+      "unique_downloads": 1990042,
+      "views": 53961,
+      "unique_views": 52184,
+      "version_downloads": 11430,
+      "version_unique_downloads": 11183,
+      "version_unique_views": 5087,
+      "version_views": 5230
     },
-    "downloads": 4666919,
-    "unique_downloads": 1922349,
-    "views": 52715,
-    "unique_views": 50945,
-    "version_downloads": 11297,
-    "version_unique_downloads": 11050,
+    "downloads": 4734620,
+    "unique_downloads": 1990042,
+    "views": 53961,
+    "unique_views": 52184,
+    "version_downloads": 11430,
+    "version_unique_downloads": 11183,
     "publication_date": "2021-02-09"
   },
   "dataverse": {
@@ -97,9 +97,16 @@
     "found": false
   },
   "github_code": {
-    "found": false,
-    "api_status": 403,
-    "repo": "DocNow/hydrator"
+    "found": true,
+    "repo": "DocNow/hydrator",
+    "stars": 440,
+    "forks": 65,
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2023-04-18T13:45:33Z",
+    "created_at": "2016-12-22T20:58:37Z",
+    "size_mb": 11.13,
+    "license": "MIT"
   },
   "datacite": {
     "registered": true,

@@ -52,7 +52,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "version": "1.0.0",
   "isLiveDataset": true,
-  "datePublished": "2026-11-18",
+  "datePublished": "2026-12-02",
   "citeAs": "Please cite the ICWSM-DataHub paper (see CITATION.cff).",
   "distribution": [
     {
@@ -61,7 +61,7 @@
       "name": "catalog-csv",
       "contentUrl": "icwsm_datahub_catalog.csv",
       "encodingFormat": "text/csv",
-      "sha256": "e438a0cddd141848bbfca64e10f0939da9fdd8938536c2e06fb83eb47c954592"
+      "sha256": "f0bcf6291dcf1c48739e52d1fe3c6a438c87ab66828e36763b2124d99860ec8c"
     }
   ],
   "recordSet": [
@@ -2175,7 +2175,7 @@
           "@type": "cr:Field",
           "@id": "papers/body_mentions_misuse",
           "name": "body_mentions_misuse",
-          "dataType": "sc:Boolean",
+          "dataType": "sc:Text",
           "description": "Regex: misuse/harm language appears in the main text (before References), i.e. not only in the checklist.",
           "source": {
             "fileObject": {
@@ -2190,7 +2190,7 @@
           "@type": "cr:Field",
           "@id": "papers/body_mentions_fair",
           "name": "body_mentions_fair",
-          "dataType": "sc:Boolean",
+          "dataType": "sc:Text",
           "description": "Regex: 'FAIR' (upper case) appears in the main text (before References), i.e. not only in the checklist.",
           "source": {
             "fileObject": {
@@ -2205,7 +2205,7 @@
           "@type": "cr:Field",
           "@id": "papers/body_mentions_datasheet",
           "name": "body_mentions_datasheet",
-          "dataType": "sc:Boolean",
+          "dataType": "sc:Text",
           "description": "Regex: datasheet / data card / data statement named in the main text (before References).",
           "source": {
             "fileObject": {

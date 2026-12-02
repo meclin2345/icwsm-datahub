@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2021_01052_icwsm_alamf_75034a",
     "year": 2021,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:34+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://crisisnlp.qcri.org/humaid_dataset.html",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://crisisnlp.qcri.org/humaid_dataset.html",
+    "primary_url_status": "DNS / connection failure",
+    "primary_resolved_url": null,
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -36,22 +36,22 @@
     "code_forks": null,
     "code_archived": null,
     "code_last_push": null,
-    "dead_link_in_wayback": null,
-    "wayback_snapshot": null
+    "dead_link_in_wayback": true,
+    "wayback_snapshot": "http://web.archive.org/web/20210118105134/https://crisisnlp.qcri.org/humaid_dataset.html"
   },
   "url_checks": [
     {
       "url": "https://crisisnlp.qcri.org/humaid_dataset.html",
-      "resolved_url": "https://crisisnlp.qcri.org/humaid_dataset.html",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": null,
+      "http_status": null,
+      "category": "DNS / connection failure",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": "text/html",
-      "checked_at": "2026-10-29T03:21:55+00:00",
-      "error": null
+      "content_type": null,
+      "checked_at": "2026-12-02T01:59:05+00:00",
+      "error": "HTTPSConnectionPool(host='crisisnlp.qcri.org', port=443): Max retries exceeded with url: /humaid_dataset.html (Caused by NameResolutionError(\"HTTPSConnection(ho"
     }
   ],
   "zenodo": {
@@ -75,5 +75,9 @@
   "datacite": {
     "registered": false
   },
-  "wayback": null
+  "wayback": {
+    "archived": true,
+    "timestamp": "20210118105134",
+    "snapshot_url": "http://web.archive.org/web/20210118105134/https://crisisnlp.qcri.org/humaid_dataset.html"
+  }
 }

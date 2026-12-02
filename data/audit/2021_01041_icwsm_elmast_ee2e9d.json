@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01041_icwsm_elmast_ee2e9d",
     "year": 2021,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:05+00:00",
     "normalized_doi": "10.5281/zenodo.4439509",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -19,9 +19,9 @@
     "file_extensions": ".csv",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 2683,
-    "downloads_unique": 2094,
-    "views_total": 2431,
+    "downloads_total": 2750,
+    "downloads_unique": 2156,
+    "views_total": 2470,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -32,10 +32,10 @@
     "code_url": "https://github.com/tugrulz/CensoredTweets",
     "code_url_status": "Alive",
     "code_url_alive": true,
-    "code_stars": null,
-    "code_forks": null,
-    "code_archived": null,
-    "code_last_push": null,
+    "code_stars": 4,
+    "code_forks": 2,
+    "code_archived": false,
+    "code_last_push": "2025-08-19T07:45:36Z",
     "dead_link_in_wayback": null,
     "wayback_snapshot": null
   },
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:55+00:00",
+      "checked_at": "2026-12-02T01:59:03+00:00",
       "error": null
     }
   ],
@@ -67,21 +67,21 @@
       ".csv"
     ],
     "stats_raw": {
-      "downloads": 2683,
-      "unique_downloads": 2094,
-      "views": 2431,
-      "unique_views": 2195,
-      "version_downloads": 2167,
-      "version_unique_downloads": 1672,
-      "version_unique_views": 1838,
-      "version_views": 2060
+      "downloads": 2750,
+      "unique_downloads": 2156,
+      "views": 2470,
+      "unique_views": 2232,
+      "version_downloads": 2209,
+      "version_unique_downloads": 1710,
+      "version_unique_views": 1872,
+      "version_views": 2096
     },
-    "downloads": 2683,
-    "unique_downloads": 2094,
-    "views": 2431,
-    "unique_views": 2195,
-    "version_downloads": 2167,
-    "version_unique_downloads": 1672,
+    "downloads": 2750,
+    "unique_downloads": 2156,
+    "views": 2470,
+    "unique_views": 2232,
+    "version_downloads": 2209,
+    "version_unique_downloads": 1710,
     "publication_date": "2021-01-14"
   },
   "dataverse": {
@@ -97,9 +97,16 @@
     "found": false
   },
   "github_code": {
-    "found": false,
-    "api_status": 403,
-    "repo": "tugrulz/CensoredTweets"
+    "found": true,
+    "repo": "tugrulz/CensoredTweets",
+    "stars": 4,
+    "forks": 2,
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2025-08-19T07:45:36Z",
+    "created_at": "2021-01-14T09:09:56Z",
+    "size_mb": 0.02,
+    "license": null
   },
   "datacite": {
     "registered": true,

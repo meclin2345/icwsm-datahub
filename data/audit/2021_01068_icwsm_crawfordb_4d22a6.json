@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01068_icwsm_crawfordb_4d22a6",
     "year": 2021,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:24+00:00",
     "normalized_doi": "10.5281/zenodo.4669960",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -21,7 +21,7 @@
     "files_empty": false,
     "downloads_total": 136,
     "downloads_unique": 76,
-    "views_total": 804,
+    "views_total": 837,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": null,
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:22:02+00:00",
+      "checked_at": "2026-12-02T01:59:22+00:00",
       "error": null
     }
   ],
@@ -67,17 +67,17 @@
     "stats_raw": {
       "downloads": 136,
       "unique_downloads": 76,
-      "views": 804,
-      "unique_views": 703,
+      "views": 837,
+      "unique_views": 731,
       "version_downloads": 132,
       "version_unique_downloads": 72,
-      "version_unique_views": 546,
-      "version_views": 642
+      "version_unique_views": 567,
+      "version_views": 668
     },
     "downloads": 136,
     "unique_downloads": 76,
-    "views": 804,
-    "unique_views": 703,
+    "views": 837,
+    "unique_views": 731,
     "version_downloads": 132,
     "version_unique_downloads": 72,
     "publication_date": "2021-01-15"

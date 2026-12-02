@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61339_avrama_ce3fb9",
     "year": 2026,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:42+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
@@ -19,7 +19,7 @@
     "file_extensions": ".md, .parquet",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 533,
+    "downloads_total": 632,
     "downloads_unique": null,
     "views_total": null,
     "downloads_metric_source": "Hugging Face (all time)",
@@ -28,7 +28,7 @@
     "datacite_publisher": null,
     "datacite_citations": null,
     "hf_likes": 0,
-    "hf_downloads_30d": 36,
+    "hf_downloads_30d": 75,
     "code_url": null,
     "code_url_status": null,
     "code_url_alive": null,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:18+00:00",
+      "checked_at": "2026-12-02T02:01:41+00:00",
       "error": null
     }
   ],
@@ -71,8 +71,8 @@
     "account_required": false,
     "private": false,
     "disabled": false,
-    "downloads_30d": 36,
-    "downloads_all_time": 533,
+    "downloads_30d": 75,
+    "downloads_all_time": 632,
     "likes": 0,
     "file_count": 6,
     "file_extensions": [

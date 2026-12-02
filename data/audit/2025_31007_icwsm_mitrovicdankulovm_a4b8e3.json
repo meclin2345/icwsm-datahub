@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2025_31007_icwsm_mitrovicdankulovm_a4b8e3",
     "year": 2025,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:05+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
@@ -19,9 +19,9 @@
     "file_extensions": ".md, .parquet",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 17800,
-    "downloads_unique": 12411,
-    "views_total": 4672,
+    "downloads_total": 18198,
+    "downloads_unique": 12711,
+    "views_total": 5194,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": false,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:23:35+00:00",
+      "checked_at": "2026-12-02T02:01:02+00:00",
       "error": null
     }
   ],
@@ -68,21 +68,21 @@
       ".parquet"
     ],
     "stats_raw": {
-      "downloads": 17800,
-      "unique_downloads": 12411,
-      "views": 4672,
-      "unique_views": 4131,
-      "version_downloads": 10158,
-      "version_unique_downloads": 6235,
-      "version_unique_views": 2922,
-      "version_views": 3204
+      "downloads": 18198,
+      "unique_downloads": 12711,
+      "views": 5194,
+      "unique_views": 4575,
+      "version_downloads": 10307,
+      "version_unique_downloads": 6352,
+      "version_unique_views": 3075,
+      "version_views": 3368
     },
-    "downloads": 17800,
-    "unique_downloads": 12411,
-    "views": 4672,
-    "unique_views": 4131,
-    "version_downloads": 10158,
-    "version_unique_downloads": 6235,
+    "downloads": 18198,
+    "unique_downloads": 12711,
+    "views": 5194,
+    "unique_views": 4575,
+    "version_downloads": 10307,
+    "version_unique_downloads": 6352,
     "publication_date": "2025-01-13"
   },
   "dataverse": {

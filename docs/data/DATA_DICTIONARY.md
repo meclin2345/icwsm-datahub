@@ -146,9 +146,9 @@ Source: **LLM** = extracted from the paper by Claude and verified (02_verify.py)
 | `funnel_open_download` | Code | bool | Files openly downloadable (not gated, empty or login-walled). |
 | `funnel_usable` | Code | bool | Openly downloadable and usable without a closed API. |
 | `n_manual_overrides` | Code | int64 | Number of fields corrected by human curators. |
-| `body_mentions_misuse` | Code | bool | Regex: misuse/harm language appears in the main text (before References), i.e. not only in the checklist. |
-| `body_mentions_fair` | Code | bool | Regex: 'FAIR' (upper case) appears in the main text (before References), i.e. not only in the checklist. |
-| `body_mentions_datasheet` | Code | bool | Regex: datasheet / data card / data statement named in the main text (before References). |
+| `body_mentions_misuse` | Code | object | Regex: misuse/harm language appears in the main text (before References), i.e. not only in the checklist. |
+| `body_mentions_fair` | Code | object | Regex: 'FAIR' (upper case) appears in the main text (before References), i.e. not only in the checklist. |
+| `body_mentions_datasheet` | Code | object | Regex: datasheet / data card / data statement named in the main text (before References). |
 | `repo_license` | Code | str | License recorded on the repository record itself (Zenodo, Dataverse, Figshare, Hugging Face, GitHub). |
 | `repo_license_present` | Code | object | True if the repository record carries a license (only for records the audit could verify). |
 | `model` | Code | str | LLM requested for extraction. |

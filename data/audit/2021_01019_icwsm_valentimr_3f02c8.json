@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01019_icwsm_valentimr_3f02c8",
     "year": 2021,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:01+00:00",
     "normalized_doi": "10.5281/zenodo.4433137",
     "doi_resolves": true,
     "n_urls_checked": 2,
@@ -21,7 +21,7 @@
     "files_empty": false,
     "downloads_total": 636,
     "downloads_unique": 510,
-    "views_total": 2661,
+    "views_total": 2708,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:49+00:00",
+      "checked_at": "2026-12-02T01:58:58+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:50+00:00",
+      "checked_at": "2026-12-02T01:58:59+00:00",
       "error": null
     }
   ],
@@ -82,17 +82,17 @@
     "stats_raw": {
       "downloads": 636,
       "unique_downloads": 510,
-      "views": 2661,
-      "unique_views": 2440,
+      "views": 2708,
+      "unique_views": 2487,
       "version_downloads": 636,
       "version_unique_downloads": 510,
-      "version_unique_views": 2431,
-      "version_views": 2652
+      "version_unique_views": 2478,
+      "version_views": 2699
     },
     "downloads": 636,
     "unique_downloads": 510,
-    "views": 2661,
-    "unique_views": 2440,
+    "views": 2708,
+    "unique_views": 2487,
     "version_downloads": 636,
     "version_unique_downloads": 510,
     "publication_date": "2021-03-15"
@@ -108,12 +108,12 @@
   },
   "github_data": {
     "found": false,
-    "api_status": 403,
+    "api_status": 404,
     "repo": "rodolfovalentim/wikipedia-contentpropagation"
   },
   "github_code": {
     "found": false,
-    "api_status": 403,
+    "api_status": 404,
     "repo": "rodolfovalentim/wikipedia-contentpropagation"
   },
   "datacite": {

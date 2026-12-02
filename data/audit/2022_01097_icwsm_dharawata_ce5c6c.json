@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2022_01097_icwsm_dharawata_ce5c6c",
     "year": 2022,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:52+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:22:22+00:00",
+      "checked_at": "2026-12-02T01:59:50+00:00",
       "error": null
     }
   ],
@@ -68,12 +68,12 @@
   },
   "github_data": {
     "found": false,
-    "api_status": 403,
+    "api_status": 404,
     "repo": "TIMANgroup/covid19_misinformation"
   },
   "github_code": {
     "found": false,
-    "api_status": 403,
+    "api_status": 404,
     "repo": "TIMANgroup/covid19_misinformation"
   },
   "datacite": {

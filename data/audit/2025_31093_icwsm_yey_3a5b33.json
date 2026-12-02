@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2025_31093_icwsm_yey_3a5b33",
     "year": 2025,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:23+00:00",
     "normalized_doi": "10.5281/zenodo.14654784",
     "doi_resolves": true,
     "n_urls_checked": 3,
@@ -19,16 +19,16 @@
     "file_extensions": ".csv",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 133,
-    "downloads_unique": 104,
-    "views_total": 206,
+    "downloads_total": 140,
+    "downloads_unique": 111,
+    "views_total": 227,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
     "datacite_publisher": "Zenodo",
     "datacite_citations": 0,
     "hf_likes": 0,
-    "hf_downloads_30d": 33,
+    "hf_downloads_30d": 56,
     "code_url": "https://github.com/YiranYe/NoisyHate",
     "code_url_status": "Alive",
     "code_url_alive": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:24:56+00:00",
+      "checked_at": "2026-12-02T02:01:18+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:24:57+00:00",
+      "checked_at": "2026-12-02T02:01:19+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:24:58+00:00",
+      "checked_at": "2026-12-02T02:01:20+00:00",
       "error": null
     }
   ],
@@ -93,21 +93,21 @@
       ".csv"
     ],
     "stats_raw": {
-      "downloads": 133,
-      "unique_downloads": 104,
-      "views": 206,
-      "unique_views": 189,
-      "version_downloads": 133,
-      "version_unique_downloads": 104,
-      "version_unique_views": 189,
-      "version_views": 206
+      "downloads": 140,
+      "unique_downloads": 111,
+      "views": 227,
+      "unique_views": 210,
+      "version_downloads": 140,
+      "version_unique_downloads": 111,
+      "version_unique_views": 210,
+      "version_views": 227
     },
-    "downloads": 133,
-    "unique_downloads": 104,
-    "views": 206,
-    "unique_views": 189,
-    "version_downloads": 133,
-    "version_unique_downloads": 104,
+    "downloads": 140,
+    "unique_downloads": 111,
+    "views": 227,
+    "unique_views": 210,
+    "version_downloads": 140,
+    "version_unique_downloads": 111,
     "publication_date": "2025-01-15"
   },
   "dataverse": {
@@ -124,8 +124,8 @@
     "account_required": false,
     "private": false,
     "disabled": false,
-    "downloads_30d": 33,
-    "downloads_all_time": 769,
+    "downloads_30d": 56,
+    "downloads_all_time": 833,
     "likes": 0,
     "file_count": 5,
     "file_extensions": [

@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2025_31054_icwsm_seidenbergers_273d24",
     "year": 2025,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:13+00:00",
     "normalized_doi": "10.17605/OSF.IO/9EH47",
     "doi_resolves": true,
     "n_urls_checked": 3,
@@ -19,9 +19,9 @@
     "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 30,
+    "downloads_total": 36,
     "downloads_unique": null,
-    "views_total": 222,
+    "views_total": 248,
     "downloads_metric_source": "DataCite usage",
     "repo_license": null,
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html",
-      "checked_at": "2026-10-29T03:24:43+00:00",
+      "checked_at": "2026-12-02T02:01:12+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html",
-      "checked_at": "2026-10-29T03:24:45+00:00",
+      "checked_at": "2026-12-02T02:01:12+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-10-29T03:24:46+00:00",
+      "checked_at": "2026-12-02T02:01:12+00:00",
       "error": null
     }
   ],
@@ -103,8 +103,8 @@
     "state": "findable",
     "publisher": "OSF",
     "landing_url": "https://osf.io/9eh47/",
-    "views": 222,
-    "downloads": 30,
+    "views": 248,
+    "downloads": 36,
     "citations": 0,
     "registered_year": "2025"
   },

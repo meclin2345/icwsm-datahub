@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01064_icwsm_consonnic_60681a",
     "year": 2021,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:20+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
@@ -19,9 +19,9 @@
     "file_extensions": ".csv",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 6763,
-    "downloads_unique": 4614,
-    "views_total": 2708,
+    "downloads_total": 6985,
+    "downloads_unique": 4835,
+    "views_total": 2749,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": false,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:58+00:00",
+      "checked_at": "2026-12-02T01:59:18+00:00",
       "error": null
     }
   ],
@@ -67,21 +67,21 @@
       ".csv"
     ],
     "stats_raw": {
-      "downloads": 6763,
-      "unique_downloads": 4614,
-      "views": 2708,
-      "unique_views": 2274,
-      "version_downloads": 6761,
-      "version_unique_downloads": 4612,
-      "version_unique_views": 2271,
-      "version_views": 2705
+      "downloads": 6985,
+      "unique_downloads": 4835,
+      "views": 2749,
+      "unique_views": 2313,
+      "version_downloads": 6983,
+      "version_unique_downloads": 4833,
+      "version_unique_views": 2310,
+      "version_views": 2746
     },
-    "downloads": 6763,
-    "unique_downloads": 4614,
-    "views": 2708,
-    "unique_views": 2274,
-    "version_downloads": 6761,
-    "version_unique_downloads": 4612,
+    "downloads": 6985,
+    "unique_downloads": 4835,
+    "views": 2749,
+    "unique_views": 2313,
+    "version_downloads": 6983,
+    "version_unique_downloads": 4833,
     "publication_date": "2020-09-14"
   },
   "dataverse": {
@@ -98,7 +98,7 @@
   },
   "github_code": {
     "found": false,
-    "api_status": 403,
+    "api_status": 404,
     "repo": "MoTiV-project/dataanalysis"
   },
   "datacite": {

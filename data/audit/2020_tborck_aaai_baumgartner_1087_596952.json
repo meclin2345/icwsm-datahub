@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2020_tborck_aaai_baumgartner_1087_596952",
     "year": 2020,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:11+00:00",
     "normalized_doi": "10.5281/zenodo.3608135",
     "doi_resolves": true,
     "n_urls_checked": 3,
@@ -19,9 +19,9 @@
     "file_extensions": ".zst",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 5901,
-    "downloads_unique": 3630,
-    "views_total": 17080,
+    "downloads_total": 5966,
+    "downloads_unique": 3683,
+    "views_total": 17417,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:32+00:00",
+      "checked_at": "2026-12-02T01:58:40+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-10-29T03:21:33+00:00",
+      "checked_at": "2026-12-02T01:58:41+00:00",
       "error": "HTTPSConnectionPool(host='files.pushshift.io', port=443): Max retries exceeded with url: /reddit/ (Caused by NameResolutionError(\"HTTPSConnection(host='files.pu"
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:22:01+00:00",
+      "checked_at": "2026-12-02T01:59:09+00:00",
       "error": null
     }
   ],
@@ -93,21 +93,21 @@
       ".zst"
     ],
     "stats_raw": {
-      "downloads": 5901,
-      "unique_downloads": 3630,
-      "views": 17080,
-      "unique_views": 15537,
-      "version_downloads": 5876,
-      "version_unique_downloads": 3612,
-      "version_unique_views": 15469,
-      "version_views": 16997
+      "downloads": 5966,
+      "unique_downloads": 3683,
+      "views": 17417,
+      "unique_views": 15861,
+      "version_downloads": 5941,
+      "version_unique_downloads": 3665,
+      "version_unique_views": 15793,
+      "version_views": 17334
     },
-    "downloads": 5901,
-    "unique_downloads": 3630,
-    "views": 17080,
-    "unique_views": 15537,
-    "version_downloads": 5876,
-    "version_unique_downloads": 3612,
+    "downloads": 5966,
+    "unique_downloads": 3683,
+    "views": 17417,
+    "unique_views": 15861,
+    "version_downloads": 5941,
+    "version_unique_downloads": 3665,
     "publication_date": "2020-01-14"
   },
   "dataverse": {

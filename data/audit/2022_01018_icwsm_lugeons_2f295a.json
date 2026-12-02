@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2022_01018_icwsm_lugeons_2f295a",
     "year": 2022,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:59:39+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
@@ -13,9 +13,9 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": null,
+    "verified_repo": "GitHub",
     "file_count": null,
-    "total_size_mb": null,
+    "total_size_mb": 23.89,
     "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
@@ -23,7 +23,7 @@
     "downloads_unique": null,
     "views_total": null,
     "downloads_metric_source": null,
-    "repo_license": null,
+    "repo_license": "MIT",
     "datacite_registered": false,
     "datacite_publisher": null,
     "datacite_citations": null,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:22:10+00:00",
+      "checked_at": "2026-12-02T01:59:37+00:00",
       "error": null
     }
   ],
@@ -67,13 +67,20 @@
     "found": false
   },
   "github_data": {
-    "found": false,
-    "api_status": 403,
-    "repo": "epfl-dlab/homepage2vec"
+    "found": true,
+    "repo": "epfl-dlab/homepage2vec",
+    "stars": 48,
+    "forks": 5,
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2024-01-22T21:31:56Z",
+    "created_at": "2021-10-25T15:18:20Z",
+    "size_mb": 23.89,
+    "license": "MIT"
   },
   "github_code": {
     "found": false,
-    "api_status": 403,
+    "api_status": 404,
     "repo": "epfldlab/homepage2vec"
   },
   "datacite": {

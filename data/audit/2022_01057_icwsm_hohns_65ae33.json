@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2022_01057_icwsm_hohns_65ae33",
     "year": 2022,
-    "audited_at": "2026-10-29T09:13:36+00:00",
+    "audited_at": "2026-12-02T02:00:14+00:00",
     "normalized_doi": "10.5281/zenodo.5844350",
     "doi_resolves": true,
     "n_urls_checked": 3,
@@ -19,9 +19,9 @@
     "file_extensions": ".tar",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 84,
-    "downloads_unique": 79,
-    "views_total": 433,
+    "downloads_total": 97,
+    "downloads_unique": 83,
+    "views_total": 443,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:22:14+00:00",
+      "checked_at": "2026-12-02T01:59:42+00:00",
       "error": null
     },
     {
@@ -63,21 +63,21 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:22:15+00:00",
+      "checked_at": "2026-12-02T01:59:43+00:00",
       "error": null
     },
     {
       "url": "http://hdl.handle.net/10993/49661",
       "resolved_url": null,
       "http_status": null,
-      "category": "Timeout",
+      "category": "TLS / certificate error",
       "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-10-29T09:11:02+00:00",
-      "error": "timeout"
+      "checked_at": "2026-12-02T01:59:43+00:00",
+      "error": "HTTPSConnectionPool(host='orbilu.uni.lu', port=443): Max retries exceeded with url: /handle/10993/49661 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C"
     }
   ],
   "zenodo": {
@@ -93,21 +93,21 @@
       ".tar"
     ],
     "stats_raw": {
-      "downloads": 84,
-      "unique_downloads": 79,
-      "views": 433,
-      "unique_views": 420,
-      "version_downloads": 82,
-      "version_unique_downloads": 78,
-      "version_unique_views": 418,
-      "version_views": 429
+      "downloads": 97,
+      "unique_downloads": 83,
+      "views": 443,
+      "unique_views": 430,
+      "version_downloads": 95,
+      "version_unique_downloads": 82,
+      "version_unique_views": 428,
+      "version_views": 439
     },
-    "downloads": 84,
-    "unique_downloads": 79,
-    "views": 433,
-    "unique_views": 420,
-    "version_downloads": 82,
-    "version_unique_downloads": 78,
+    "downloads": 97,
+    "unique_downloads": 83,
+    "views": 443,
+    "unique_views": 430,
+    "version_downloads": 95,
+    "version_unique_downloads": 82,
     "publication_date": "2022-01-13"
   },
   "dataverse": {

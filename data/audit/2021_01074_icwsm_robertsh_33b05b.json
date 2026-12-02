@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01074_icwsm_robertsh_33b05b",
     "year": 2021,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:18+00:00",
     "normalized_doi": "10.7910/DVN/4F7TZW",
     "doi_resolves": true,
     "n_urls_checked": 7,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-10-29T03:22:03+00:00",
+      "checked_at": "2026-12-02T01:59:24+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-10-29T03:22:03+00:00",
+      "checked_at": "2026-12-02T01:59:24+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-10-29T03:22:04+00:00",
+      "checked_at": "2026-12-02T01:59:24+00:00",
       "error": "HTTPSConnectionPool(host='tools.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='tools.mediacl"
     },
     {
@@ -89,7 +89,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:22:32+00:00",
+      "checked_at": "2026-12-02T01:59:52+00:00",
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-10-29T03:22:34+00:00",
+      "checked_at": "2026-12-02T01:59:53+00:00",
       "error": "HTTPSConnectionPool(host='topics.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='topics.media"
     },
     {
@@ -115,7 +115,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-10-29T03:23:02+00:00",
+      "checked_at": "2026-12-02T02:00:21+00:00",
       "error": "HTTPSConnectionPool(host='explorer.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='explorer.m"
     },
     {
@@ -128,7 +128,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-10-29T03:23:30+00:00",
+      "checked_at": "2026-12-02T02:00:49+00:00",
       "error": "HTTPSConnectionPool(host='sources.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sources.med"
     }
   ],

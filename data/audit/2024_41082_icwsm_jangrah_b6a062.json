@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2024_41082_icwsm_jangrah_b6a062",
     "year": 2024,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:00:59+00:00",
     "normalized_doi": "10.5281/zenodo.8347427",
     "doi_resolves": true,
     "n_urls_checked": 2,
@@ -19,9 +19,9 @@
     "file_extensions": ".zip",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 266,
-    "downloads_unique": 205,
-    "views_total": 314,
+    "downloads_total": 326,
+    "downloads_unique": 226,
+    "views_total": 338,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html",
-      "checked_at": "2026-10-29T03:23:29+00:00",
+      "checked_at": "2026-12-02T02:00:55+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:23:30+00:00",
+      "checked_at": "2026-12-02T02:00:56+00:00",
       "error": null
     }
   ],
@@ -80,21 +80,21 @@
       ".zip"
     ],
     "stats_raw": {
-      "downloads": 266,
-      "unique_downloads": 205,
-      "views": 314,
-      "unique_views": 292,
-      "version_downloads": 266,
-      "version_unique_downloads": 205,
-      "version_unique_views": 291,
-      "version_views": 313
+      "downloads": 326,
+      "unique_downloads": 226,
+      "views": 338,
+      "unique_views": 313,
+      "version_downloads": 326,
+      "version_unique_downloads": 226,
+      "version_unique_views": 312,
+      "version_views": 337
     },
-    "downloads": 266,
-    "unique_downloads": 205,
-    "views": 314,
-    "unique_views": 292,
-    "version_downloads": 266,
-    "version_unique_downloads": 205,
+    "downloads": 326,
+    "unique_downloads": 226,
+    "views": 338,
+    "unique_views": 313,
+    "version_downloads": 326,
+    "version_unique_downloads": 226,
     "publication_date": "2023-09-15"
   },
   "dataverse": {

@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61013_vermap_a42350",
     "year": 2026,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:31+00:00",
     "normalized_doi": "10.7910/DVN/MOCQTZ",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -32,7 +32,7 @@
     "code_url": "https://github.com/kokiljaidka/mediaspin",
     "code_url_status": "Alive",
     "code_url_alive": true,
-    "code_stars": 0,
+    "code_stars": 1,
     "code_forks": 0,
     "code_archived": false,
     "code_last_push": "2026-03-22T18:26:09Z",
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-10-29T03:25:07+00:00",
+      "checked_at": "2026-12-02T02:01:29+00:00",
       "error": null
     }
   ],
@@ -88,7 +88,7 @@
   "github_code": {
     "found": true,
     "repo": "kokiljaidka/mediaspin",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "archived": false,
     "disabled": false,

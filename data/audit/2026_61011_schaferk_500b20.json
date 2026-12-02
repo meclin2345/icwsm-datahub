@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61011_schaferk_500b20",
     "year": 2026,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:31+00:00",
     "normalized_doi": "10.5281/zenodo.18162470",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -21,7 +21,7 @@
     "files_empty": false,
     "downloads_total": 11,
     "downloads_unique": 4,
-    "views_total": 204,
+    "views_total": 268,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": null,
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:07+00:00",
+      "checked_at": "2026-12-02T02:01:28+00:00",
       "error": null
     }
   ],
@@ -67,17 +67,17 @@
     "stats_raw": {
       "downloads": 11,
       "unique_downloads": 4,
-      "views": 204,
-      "unique_views": 160,
+      "views": 268,
+      "unique_views": 219,
       "version_downloads": 11,
       "version_unique_downloads": 4,
-      "version_unique_views": 160,
-      "version_views": 204
+      "version_unique_views": 219,
+      "version_views": 268
     },
     "downloads": 11,
     "unique_downloads": 4,
-    "views": 204,
-    "unique_views": 160,
+    "views": 268,
+    "unique_views": 219,
     "version_downloads": 11,
     "version_unique_downloads": 4,
     "publication_date": "2026-01"

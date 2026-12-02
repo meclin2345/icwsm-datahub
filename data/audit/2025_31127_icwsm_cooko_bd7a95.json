@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2025_31127_icwsm_cooko_bd7a95",
     "year": 2025,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:29+00:00",
     "normalized_doi": "10.5281/zenodo.14659362",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -19,9 +19,9 @@
     "file_extensions": ".csv, .pdf",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 726,
-    "downloads_unique": 656,
-    "views_total": 396,
+    "downloads_total": 778,
+    "downloads_unique": 702,
+    "views_total": 444,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-nc-sa-2.0",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:04+00:00",
+      "checked_at": "2026-12-02T02:01:25+00:00",
       "error": null
     }
   ],
@@ -68,21 +68,21 @@
       ".pdf"
     ],
     "stats_raw": {
-      "downloads": 726,
-      "unique_downloads": 656,
-      "views": 396,
-      "unique_views": 366,
-      "version_downloads": 726,
-      "version_unique_downloads": 656,
-      "version_unique_views": 366,
-      "version_views": 396
+      "downloads": 778,
+      "unique_downloads": 702,
+      "views": 444,
+      "unique_views": 413,
+      "version_downloads": 778,
+      "version_unique_downloads": 702,
+      "version_unique_views": 413,
+      "version_views": 444
     },
-    "downloads": 726,
-    "unique_downloads": 656,
-    "views": 396,
-    "unique_views": 366,
-    "version_downloads": 726,
-    "version_unique_downloads": 656,
+    "downloads": 778,
+    "unique_downloads": 702,
+    "views": 444,
+    "unique_views": 413,
+    "version_downloads": 778,
+    "version_unique_downloads": 702,
     "publication_date": "2025-01-15"
   },
   "dataverse": {

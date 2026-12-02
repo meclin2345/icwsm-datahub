@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61195_goncalvesa_e8a17a",
     "year": 2026,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T02:01:32+00:00",
     "normalized_doi": "10.13012/B2IDB-9307654_V1",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:25:10+00:00",
+      "checked_at": "2026-12-02T02:01:31+00:00",
       "error": null
     }
   ],

@@ -3,7 +3,7 @@ message: "If you use ICWSM-DataHub, please cite it as below."
 type: dataset
 title: "ICWSM-DataHub: a catalog and accessibility audit of ICWSM Dataset Track datasets (2020-2026)"
 version: 1.0.0
-date-released: 2026-11-18
+date-released: 2026-12-02
 license: CC-BY-4.0
 authors:
   - family-names: "Francis"

@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2020_tborck_aaai_papasavvaa_1099_49edfa",
     "year": 2020,
-    "audited_at": "2026-10-29T09:11:02+00:00",
+    "audited_at": "2026-12-02T01:58:53+00:00",
     "normalized_doi": "10.5281/zenodo.3606810",
     "doi_resolves": true,
     "n_urls_checked": 2,
@@ -19,9 +19,9 @@
     "file_extensions": ".pdf, .zst",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 46912,
-    "downloads_unique": 37197,
-    "views_total": 48841,
+    "downloads_total": 47742,
+    "downloads_unique": 37486,
+    "views_total": 49580,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:42+00:00",
+      "checked_at": "2026-12-02T01:58:50+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-10-29T03:21:43+00:00",
+      "checked_at": "2026-12-02T01:58:50+00:00",
       "error": null
     }
   ],
@@ -81,21 +81,21 @@
       ".zst"
     ],
     "stats_raw": {
-      "downloads": 46912,
-      "unique_downloads": 37197,
-      "views": 48841,
-      "unique_views": 44275,
-      "version_downloads": 46645,
-      "version_unique_downloads": 36987,
-      "version_unique_views": 44033,
-      "version_views": 48574
+      "downloads": 47742,
+      "unique_downloads": 37486,
+      "views": 49580,
+      "unique_views": 44964,
+      "version_downloads": 47475,
+      "version_unique_downloads": 37276,
+      "version_unique_views": 44722,
+      "version_views": 49313
     },
-    "downloads": 46912,
-    "unique_downloads": 37197,
-    "views": 48841,
-    "unique_views": 44275,
-    "version_downloads": 46645,
-    "version_unique_downloads": 36987,
+    "downloads": 47742,
+    "unique_downloads": 37486,
+    "views": 49580,
+    "unique_views": 44964,
+    "version_downloads": 47475,
+    "version_unique_downloads": 37276,
     "publication_date": "2020-01-13"
   },
   "dataverse": {
