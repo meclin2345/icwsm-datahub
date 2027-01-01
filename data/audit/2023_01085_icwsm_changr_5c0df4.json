@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2023_01085_icwsm_changr_5c0df4",
     "year": 2023,
-    "audited_at": "2026-12-02T02:00:33+00:00",
+    "audited_at": "2027-01-01T14:54:18+00:00",
     "normalized_doi": "10.7910/DVN/STU0J5",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -13,17 +13,17 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 370,
-    "total_size_mb": 1412.68,
-    "file_extensions": ".csv",
+    "verified_repo": "DataCite (Harvard Dataverse)",
+    "file_count": null,
+    "total_size_mb": null,
+    "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 95914,
-    "downloads_unique": 424,
-    "views_total": 98158,
-    "downloads_metric_source": "Dataverse Make Data Count",
-    "repo_license": "CC0 1.0",
+    "downloads_total": 304,
+    "downloads_unique": null,
+    "views_total": 1165,
+    "downloads_metric_source": "DataCite usage",
+    "repo_license": null,
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
     "datacite_citations": 0,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T02:00:32+00:00",
+      "checked_at": "2027-01-01T14:53:49+00:00",
       "error": null
     }
   ],
@@ -58,23 +58,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/STU0J5",
-    "version_state": "RELEASED",
-    "license": "CC0 1.0",
-    "file_count": 370,
-    "restricted_file_count": 0,
-    "restricted": false,
-    "partially_restricted": false,
-    "total_size_mb": 1412.68,
-    "file_extensions": [
-      ".csv"
-    ],
-    "terms_of_access": false,
-    "downloadsTotal": 95914,
-    "viewsTotal": 98158,
-    "downloadsUnique": 424
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

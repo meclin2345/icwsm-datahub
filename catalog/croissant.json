@@ -52,7 +52,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "version": "1.0.0",
   "isLiveDataset": true,
-  "datePublished": "2026-12-02",
+  "datePublished": "2027-01-01",
   "citeAs": "Please cite the ICWSM-DataHub paper (see CITATION.cff).",
   "distribution": [
     {
@@ -61,7 +61,7 @@
       "name": "catalog-csv",
       "contentUrl": "icwsm_datahub_catalog.csv",
       "encodingFormat": "text/csv",
-      "sha256": "f0bcf6291dcf1c48739e52d1fe3c6a438c87ab66828e36763b2124d99860ec8c"
+      "sha256": "24235f5a8ab116880a6cc938710728e034df39ddb6e92e90191fc6ad88e96e7d"
     }
   ],
   "recordSet": [

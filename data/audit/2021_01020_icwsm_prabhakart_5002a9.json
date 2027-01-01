@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2021_01020_icwsm_prabhakart_5002a9",
     "year": 2021,
-    "audited_at": "2026-12-02T01:59:01+00:00",
+    "audited_at": "2027-01-01T14:50:34+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://zenodo.org/record/4032629",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/4032629",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F4032629",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": ".zip",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 177,
-    "downloads_unique": 144,
-    "views_total": 862,
+    "downloads_total": 182,
+    "downloads_unique": 148,
+    "views_total": 888,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": false,
@@ -36,21 +36,21 @@
     "code_forks": null,
     "code_archived": null,
     "code_last_push": null,
-    "dead_link_in_wayback": null,
-    "wayback_snapshot": null
+    "dead_link_in_wayback": true,
+    "wayback_snapshot": "http://web.archive.org/web/20220109170237/https://zenodo.org/record/4032629"
   },
   "url_checks": [
     {
       "url": "https://zenodo.org/record/4032629",
-      "resolved_url": "https://zenodo.org/records/4032629",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F4032629",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:58:59+00:00",
+      "checked_at": "2027-01-01T14:50:29+00:00",
       "error": null
     }
   ],
@@ -67,21 +67,21 @@
       ".zip"
     ],
     "stats_raw": {
-      "downloads": 177,
-      "unique_downloads": 144,
-      "views": 862,
-      "unique_views": 822,
-      "version_downloads": 177,
-      "version_unique_downloads": 144,
-      "version_unique_views": 821,
-      "version_views": 861
+      "downloads": 182,
+      "unique_downloads": 148,
+      "views": 888,
+      "unique_views": 846,
+      "version_downloads": 182,
+      "version_unique_downloads": 148,
+      "version_unique_views": 845,
+      "version_views": 887
     },
-    "downloads": 177,
-    "unique_downloads": 144,
-    "views": 862,
-    "unique_views": 822,
-    "version_downloads": 177,
-    "version_unique_downloads": 144,
+    "downloads": 182,
+    "unique_downloads": 148,
+    "views": 888,
+    "unique_views": 846,
+    "version_downloads": 182,
+    "version_unique_downloads": 148,
     "publication_date": "2020-09-15"
   },
   "dataverse": {
@@ -102,5 +102,9 @@
   "datacite": {
     "registered": false
   },
-  "wayback": null
+  "wayback": {
+    "archived": true,
+    "timestamp": "20220109170237",
+    "snapshot_url": "http://web.archive.org/web/20220109170237/https://zenodo.org/record/4032629"
+  }
 }

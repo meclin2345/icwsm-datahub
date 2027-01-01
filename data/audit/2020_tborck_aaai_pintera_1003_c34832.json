@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2020_tborck_aaai_pintera_1003_c34832",
     "year": 2020,
-    "audited_at": "2026-12-02T01:58:55+00:00",
+    "audited_at": "2027-01-01T14:50:26+00:00",
     "normalized_doi": "10.5281/zenodo.3603330",
-    "doi_resolves": true,
+    "doi_resolves": false,
     "n_urls_checked": 3,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://doi.org/10.5281/zenodo.3603330",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/3603330",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F3603330",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": ".csv",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 1264,
-    "downloads_unique": 1066,
-    "views_total": 2286,
+    "downloads_total": 1293,
+    "downloads_unique": 1095,
+    "views_total": 2381,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -36,34 +36,34 @@
     "code_forks": null,
     "code_archived": null,
     "code_last_push": null,
-    "dead_link_in_wayback": null,
-    "wayback_snapshot": null
+    "dead_link_in_wayback": true,
+    "wayback_snapshot": "http://web.archive.org/web/20200209045353/https://zenodo.org/record/3603330"
   },
   "url_checks": [
     {
       "url": "https://doi.org/10.5281/zenodo.3603330",
-      "resolved_url": "https://zenodo.org/records/3603330",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F3603330",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:58:50+00:00",
+      "checked_at": "2027-01-01T14:50:20+00:00",
       "error": null
     },
     {
       "url": "https://zenodo.org/record/3603330",
-      "resolved_url": "https://zenodo.org/records/3603330",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F3603330",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:58:51+00:00",
+      "checked_at": "2027-01-01T14:50:21+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:58:52+00:00",
+      "checked_at": "2027-01-01T14:50:24+00:00",
       "error": null
     }
   ],
@@ -93,21 +93,21 @@
       ".csv"
     ],
     "stats_raw": {
-      "downloads": 1264,
-      "unique_downloads": 1066,
-      "views": 2286,
-      "unique_views": 2155,
-      "version_downloads": 1262,
-      "version_unique_downloads": 1064,
-      "version_unique_views": 2148,
-      "version_views": 2279
+      "downloads": 1293,
+      "unique_downloads": 1095,
+      "views": 2381,
+      "unique_views": 2246,
+      "version_downloads": 1291,
+      "version_unique_downloads": 1093,
+      "version_unique_views": 2239,
+      "version_views": 2374
     },
-    "downloads": 1264,
-    "unique_downloads": 1066,
-    "views": 2286,
-    "unique_views": 2155,
-    "version_downloads": 1262,
-    "version_unique_downloads": 1064,
+    "downloads": 1293,
+    "unique_downloads": 1095,
+    "views": 2381,
+    "unique_views": 2246,
+    "version_downloads": 1291,
+    "version_unique_downloads": 1093,
     "publication_date": "2020-01-14"
   },
   "dataverse": {
@@ -139,5 +139,9 @@
     "citations": 0,
     "registered_year": "2020"
   },
-  "wayback": null
+  "wayback": {
+    "archived": true,
+    "timestamp": "20200209045353",
+    "snapshot_url": "http://web.archive.org/web/20200209045353/https://zenodo.org/record/3603330"
+  }
 }

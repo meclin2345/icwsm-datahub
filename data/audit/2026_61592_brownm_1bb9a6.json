@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61592_brownm_1bb9a6",
     "year": 2026,
-    "audited_at": "2026-12-02T02:01:49+00:00",
+    "audited_at": "2027-01-01T14:56:49+00:00",
     "normalized_doi": "10.3886/sqhd-kv39",
     "doi_resolves": false,
     "n_urls_checked": 3,
@@ -50,21 +50,21 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T02:01:47+00:00",
+      "checked_at": "2027-01-01T14:56:19+00:00",
       "error": null
     },
     {
       "url": "https://socialmediaarchive.org",
-      "resolved_url": "https://www.icpsr.umich.edu/sites/somar/home",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": null,
+      "http_status": null,
+      "category": "TLS / certificate error",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:48+00:00",
-      "error": null
+      "content_type": null,
+      "checked_at": "2027-01-01T14:56:20+00:00",
+      "error": "HTTPSConnectionPool(host='socialmediaarchive.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICAT"
     },
     {
       "url": "https://www.candidata24.org/",
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html;charset=utf-8",
-      "checked_at": "2026-12-02T02:01:48+00:00",
+      "checked_at": "2027-01-01T14:56:49+00:00",
       "error": null
     }
   ],

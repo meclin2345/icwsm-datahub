@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2024_41071_icwsm_shaym_9daa1f",
     "year": 2024,
-    "audited_at": "2026-12-02T02:00:53+00:00",
+    "audited_at": "2027-01-01T14:55:01+00:00",
     "normalized_doi": "10.7910/DVN/RQBWAC",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -13,17 +13,17 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 2,
-    "total_size_mb": 5.48,
-    "file_extensions": ".tsv",
+    "verified_repo": "DataCite (Harvard Dataverse)",
+    "file_count": null,
+    "total_size_mb": null,
+    "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 147,
-    "downloads_unique": 62,
-    "views_total": 517,
-    "downloads_metric_source": "Dataverse Make Data Count",
-    "repo_license": "CC BY-NC-SA 4.0",
+    "downloads_total": 43,
+    "downloads_unique": null,
+    "views_total": 261,
+    "downloads_metric_source": "DataCite usage",
+    "repo_license": null,
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
     "datacite_citations": 0,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T02:00:50+00:00",
+      "checked_at": "2027-01-01T14:54:32+00:00",
       "error": null
     }
   ],
@@ -58,23 +58,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/RQBWAC",
-    "version_state": "RELEASED",
-    "license": "CC BY-NC-SA 4.0",
-    "file_count": 2,
-    "restricted_file_count": 0,
-    "restricted": false,
-    "partially_restricted": false,
-    "total_size_mb": 5.48,
-    "file_extensions": [
-      ".tsv"
-    ],
-    "terms_of_access": false,
-    "downloadsTotal": 147,
-    "viewsTotal": 517,
-    "downloadsUnique": 62
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

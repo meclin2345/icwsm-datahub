@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2023_01026_icwsm_abdaljalils_59a4ec",
     "year": 2023,
-    "audited_at": "2026-12-02T02:00:23+00:00",
+    "audited_at": "2027-01-01T14:54:07+00:00",
     "normalized_doi": "10.7910/DVN/LBXV9O",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -13,17 +13,17 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 1,
-    "total_size_mb": 2.01,
-    "file_extensions": ".xlsx",
+    "verified_repo": "DataCite (Harvard Dataverse)",
+    "file_count": null,
+    "total_size_mb": null,
+    "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 351,
-    "downloads_unique": 329,
-    "views_total": 2041,
-    "downloads_metric_source": "Dataverse Make Data Count",
-    "repo_license": "CC0 1.0",
+    "downloads_total": 321,
+    "downloads_unique": null,
+    "views_total": 1079,
+    "downloads_metric_source": "DataCite usage",
+    "repo_license": null,
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
     "datacite_citations": 3,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T02:00:22+00:00",
+      "checked_at": "2027-01-01T14:53:36+00:00",
       "error": null
     }
   ],
@@ -58,23 +58,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/LBXV9O",
-    "version_state": "RELEASED",
-    "license": "CC0 1.0",
-    "file_count": 1,
-    "restricted_file_count": 0,
-    "restricted": false,
-    "partially_restricted": false,
-    "total_size_mb": 2.01,
-    "file_extensions": [
-      ".xlsx"
-    ],
-    "terms_of_access": false,
-    "downloadsTotal": 351,
-    "viewsTotal": 2041,
-    "downloadsUnique": 329
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

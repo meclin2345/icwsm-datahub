@@ -2,11 +2,11 @@
   "summary": {
     "paper_id": "2023_01095_icwsm_susannepohlj_c21e7d",
     "year": 2023,
-    "audited_at": "2026-12-02T02:00:35+00:00",
+    "audited_at": "2027-01-01T14:54:16+00:00",
     "normalized_doi": "10.7802/2555",
     "doi_resolves": false,
     "n_urls_checked": 2,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://doi.org/10.7802/2555",
     "primary_url_status": "Restricted / forbidden (403)",
     "primary_resolved_url": "https://search.gesis.org/research_data/SDN-10.7802-2555?doi=10.7802/2555",
@@ -21,7 +21,7 @@
     "files_empty": false,
     "downloads_total": 146,
     "downloads_unique": 49,
-    "views_total": 884,
+    "views_total": 903,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": null,
     "datacite_registered": true,
@@ -36,7 +36,7 @@
     "code_forks": null,
     "code_archived": null,
     "code_last_push": null,
-    "dead_link_in_wayback": null,
+    "dead_link_in_wayback": false,
     "wayback_snapshot": null
   },
   "url_checks": [
@@ -50,20 +50,20 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T02:00:33+00:00",
+      "checked_at": "2027-01-01T14:54:10+00:00",
       "error": null
     },
     {
       "url": "https://doi.org/10.5281/zenodo.7804846",
-      "resolved_url": "https://zenodo.org/records/7804846",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F7804846",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:00:34+00:00",
+      "checked_at": "2027-01-01T14:54:10+00:00",
       "error": null
     }
   ],
@@ -80,17 +80,17 @@
     "stats_raw": {
       "downloads": 146,
       "unique_downloads": 49,
-      "views": 884,
-      "unique_views": 811,
+      "views": 903,
+      "unique_views": 828,
       "version_downloads": 87,
       "version_unique_downloads": 29,
-      "version_unique_views": 352,
-      "version_views": 382
+      "version_unique_views": 362,
+      "version_views": 393
     },
     "downloads": 146,
     "unique_downloads": 49,
-    "views": 884,
-    "unique_views": 811,
+    "views": 903,
+    "unique_views": 828,
     "version_downloads": 87,
     "version_unique_downloads": 29,
     "publication_date": "2022-03-25"
@@ -120,5 +120,9 @@
     "citations": 0,
     "registered_year": "2023"
   },
-  "wayback": null
+  "wayback": {
+    "archived": false,
+    "timestamp": null,
+    "snapshot_url": null
+  }
 }

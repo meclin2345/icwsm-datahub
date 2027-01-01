@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61500_urmana_431c1b",
     "year": 2026,
-    "audited_at": "2026-12-02T02:01:47+00:00",
+    "audited_at": "2027-01-01T14:56:16+00:00",
     "normalized_doi": "10.57967/hf/7531",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -19,7 +19,7 @@
     "file_extensions": ".csv, .md, .pdf, .py, .r, .zip",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 4776,
+    "downloads_total": 6812,
     "downloads_unique": null,
     "views_total": null,
     "downloads_metric_source": "Hugging Face (all time)",
@@ -28,7 +28,7 @@
     "datacite_publisher": "Hugging Face",
     "datacite_citations": 0,
     "hf_likes": 5,
-    "hf_downloads_30d": 1257,
+    "hf_downloads_30d": 1998,
     "code_url": "https://github.com/aurman21/googletrendarchive",
     "code_url_status": "Alive",
     "code_url_alive": true,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:45+00:00",
+      "checked_at": "2027-01-01T14:56:15+00:00",
       "error": null
     }
   ],
@@ -71,8 +71,8 @@
     "account_required": false,
     "private": false,
     "disabled": false,
-    "downloads_30d": 1257,
-    "downloads_all_time": 4776,
+    "downloads_30d": 1998,
+    "downloads_all_time": 6812,
     "likes": 5,
     "file_count": 10,
     "file_extensions": [

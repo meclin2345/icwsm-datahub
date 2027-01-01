@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61195_goncalvesa_e8a17a",
     "year": 2026,
-    "audited_at": "2026-12-02T02:01:32+00:00",
+    "audited_at": "2027-01-01T14:55:55+00:00",
     "normalized_doi": "10.13012/B2IDB-9307654_V1",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -43,14 +43,14 @@
     {
       "url": "https://doi.org/10.13012/B2IDB-9307654_V1",
       "resolved_url": "https://databank.illinois.edu/datasets/IDB-9307654",
-      "http_status": 200,
+      "http_status": 202,
       "category": "Alive",
       "alive": true,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:31+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "checked_at": "2027-01-01T14:55:55+00:00",
       "error": null
     }
   ],

@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2022_01057_icwsm_hohns_65ae33",
     "year": 2022,
-    "audited_at": "2026-12-02T02:00:14+00:00",
+    "audited_at": "2027-01-01T14:52:38+00:00",
     "normalized_doi": "10.5281/zenodo.5844350",
-    "doi_resolves": true,
+    "doi_resolves": false,
     "n_urls_checked": 3,
     "any_url_alive": true,
     "primary_url": "https://doi.org/10.5281/zenodo.5844350",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/5844350",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F5844350",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": ".tar",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 97,
-    "downloads_unique": 83,
-    "views_total": 443,
+    "downloads_total": 233,
+    "downloads_unique": 119,
+    "views_total": 470,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -42,15 +42,15 @@
   "url_checks": [
     {
       "url": "https://doi.org/10.5281/zenodo.5844350",
-      "resolved_url": "https://zenodo.org/records/5844350",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F5844350",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:59:42+00:00",
+      "checked_at": "2027-01-01T14:52:06+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:59:43+00:00",
+      "checked_at": "2027-01-01T14:52:06+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-12-02T01:59:43+00:00",
+      "checked_at": "2027-01-01T14:52:07+00:00",
       "error": "HTTPSConnectionPool(host='orbilu.uni.lu', port=443): Max retries exceeded with url: /handle/10993/49661 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: C"
     }
   ],
@@ -93,21 +93,21 @@
       ".tar"
     ],
     "stats_raw": {
-      "downloads": 97,
-      "unique_downloads": 83,
-      "views": 443,
-      "unique_views": 430,
-      "version_downloads": 95,
-      "version_unique_downloads": 82,
-      "version_unique_views": 428,
-      "version_views": 439
+      "downloads": 233,
+      "unique_downloads": 119,
+      "views": 470,
+      "unique_views": 456,
+      "version_downloads": 231,
+      "version_unique_downloads": 118,
+      "version_unique_views": 454,
+      "version_views": 466
     },
-    "downloads": 97,
-    "unique_downloads": 83,
-    "views": 443,
-    "unique_views": 430,
-    "version_downloads": 95,
-    "version_unique_downloads": 82,
+    "downloads": 233,
+    "unique_downloads": 119,
+    "views": 470,
+    "unique_views": 456,
+    "version_downloads": 231,
+    "version_unique_downloads": 118,
     "publication_date": "2022-01-13"
   },
   "dataverse": {

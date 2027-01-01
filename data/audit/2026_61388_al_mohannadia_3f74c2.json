@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2026_61388_al_mohannadia_3f74c2",
     "year": 2026,
-    "audited_at": "2026-12-02T02:01:46+00:00",
+    "audited_at": "2027-01-01T14:56:14+00:00",
     "normalized_doi": "10.5281/zenodo.18267769",
-    "doi_resolves": true,
+    "doi_resolves": false,
     "n_urls_checked": 1,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://doi.org/10.5281/zenodo.18267769",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/20306919",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Fdoi%2F10.5281%2Fzenodo.18267769",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": ".zip",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 407,
-    "downloads_unique": 254,
-    "views_total": 1524,
+    "downloads_total": 440,
+    "downloads_unique": 275,
+    "views_total": 1779,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-sa-4.0",
     "datacite_registered": true,
@@ -36,21 +36,21 @@
     "code_forks": 1,
     "code_archived": false,
     "code_last_push": "2026-05-19T17:45:31Z",
-    "dead_link_in_wayback": null,
+    "dead_link_in_wayback": false,
     "wayback_snapshot": null
   },
   "url_checks": [
     {
       "url": "https://doi.org/10.5281/zenodo.18267769",
-      "resolved_url": "https://zenodo.org/records/20306919",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Fdoi%2F10.5281%2Fzenodo.18267769",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:42+00:00",
+      "checked_at": "2027-01-01T14:56:11+00:00",
       "error": null
     }
   ],
@@ -67,21 +67,21 @@
       ".zip"
     ],
     "stats_raw": {
-      "downloads": 407,
-      "unique_downloads": 254,
-      "views": 1524,
-      "unique_views": 1342,
-      "version_downloads": 219,
-      "version_unique_downloads": 91,
-      "version_unique_views": 368,
-      "version_views": 428
+      "downloads": 440,
+      "unique_downloads": 275,
+      "views": 1779,
+      "unique_views": 1588,
+      "version_downloads": 232,
+      "version_unique_downloads": 98,
+      "version_unique_views": 474,
+      "version_views": 538
     },
-    "downloads": 407,
-    "unique_downloads": 254,
-    "views": 1524,
-    "unique_views": 1342,
-    "version_downloads": 219,
-    "version_unique_downloads": 91,
+    "downloads": 440,
+    "unique_downloads": 275,
+    "views": 1779,
+    "unique_views": 1588,
+    "version_downloads": 232,
+    "version_unique_downloads": 98,
     "publication_date": "2026-05"
   },
   "dataverse": {
@@ -118,5 +118,9 @@
     "citations": 0,
     "registered_year": "2026"
   },
-  "wayback": null
+  "wayback": {
+    "archived": false,
+    "timestamp": null,
+    "snapshot_url": null
+  }
 }

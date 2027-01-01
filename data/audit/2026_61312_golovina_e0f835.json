@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2026_61312_golovina_e0f835",
     "year": 2026,
-    "audited_at": "2026-12-02T02:01:42+00:00",
+    "audited_at": "2027-01-01T14:56:10+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://zenodo.org/records/18262126",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/18262126",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecords%2F18262126",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": "",
     "is_restricted": true,
     "files_empty": false,
-    "downloads_total": 1969,
-    "downloads_unique": 1546,
-    "views_total": 2720,
+    "downloads_total": 2638,
+    "downloads_unique": 1916,
+    "views_total": 3146,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "odc-by",
     "datacite_registered": false,
@@ -36,21 +36,21 @@
     "code_forks": null,
     "code_archived": null,
     "code_last_push": null,
-    "dead_link_in_wayback": null,
-    "wayback_snapshot": null
+    "dead_link_in_wayback": true,
+    "wayback_snapshot": "http://web.archive.org/web/20260518042540/https://zenodo.org/records/18262126"
   },
   "url_checks": [
     {
       "url": "https://zenodo.org/records/18262126",
-      "resolved_url": "https://zenodo.org/records/18262126",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecords%2F18262126",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:37+00:00",
+      "checked_at": "2027-01-01T14:56:08+00:00",
       "error": null
     }
   ],
@@ -65,19 +65,19 @@
     "total_size_mb": 0.0,
     "file_extensions": [],
     "stats_raw": {
-      "downloads": 1969,
-      "unique_downloads": 1546,
-      "views": 2720,
-      "unique_views": 1392,
+      "downloads": 2638,
+      "unique_downloads": 1916,
+      "views": 3146,
+      "unique_views": 1793,
       "version_downloads": 1142,
       "version_unique_downloads": 1029,
-      "version_unique_views": 970,
-      "version_views": 1076
+      "version_unique_views": 1164,
+      "version_views": 1279
     },
-    "downloads": 1969,
-    "unique_downloads": 1546,
-    "views": 2720,
-    "unique_views": 1392,
+    "downloads": 2638,
+    "unique_downloads": 1916,
+    "views": 3146,
+    "unique_views": 1793,
     "version_downloads": 1142,
     "version_unique_downloads": 1029,
     "publication_date": "2026-01-15"
@@ -102,5 +102,9 @@
   "datacite": {
     "registered": false
   },
-  "wayback": null
+  "wayback": {
+    "archived": true,
+    "timestamp": "20260518042540",
+    "snapshot_url": "http://web.archive.org/web/20260518042540/https://zenodo.org/records/18262126"
+  }
 }

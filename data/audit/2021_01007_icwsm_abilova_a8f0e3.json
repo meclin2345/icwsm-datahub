@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01007_icwsm_abilova_a8f0e3",
     "year": 2021,
-    "audited_at": "2026-12-02T01:58:59+00:00",
+    "audited_at": "2027-01-01T14:50:32+00:00",
     "normalized_doi": "10.6084/m9.figshare.13571084",
     "doi_resolves": true,
     "n_urls_checked": 4,
@@ -32,7 +32,7 @@
     "code_url": "https://github.com/sTechLab/VoterFraud2020",
     "code_url_status": "Alive",
     "code_url_alive": true,
-    "code_stars": 53,
+    "code_stars": 54,
     "code_forks": 11,
     "code_archived": false,
     "code_last_push": "2022-01-18T00:00:08Z",
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html",
-      "checked_at": "2026-12-02T01:58:55+00:00",
+      "checked_at": "2027-01-01T14:50:26+00:00",
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:58:56+00:00",
+      "content_type": "text/html",
+      "checked_at": "2027-01-01T14:50:28+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:58:56+00:00",
+      "checked_at": "2027-01-01T14:50:28+00:00",
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:58:57+00:00",
+      "checked_at": "2027-01-01T14:50:29+00:00",
       "error": null
     }
   ],
@@ -118,7 +118,7 @@
   "github_data": {
     "found": true,
     "repo": "sTechLab/VoterFraud2020",
-    "stars": 53,
+    "stars": 54,
     "forks": 11,
     "archived": false,
     "disabled": false,
@@ -130,7 +130,7 @@
   "github_code": {
     "found": true,
     "repo": "sTechLab/VoterFraud2020",
-    "stars": 53,
+    "stars": 54,
     "forks": 11,
     "archived": false,
     "disabled": false,

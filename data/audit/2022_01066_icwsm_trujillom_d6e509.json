@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2022_01066_icwsm_trujillom_d6e509",
     "year": 2022,
-    "audited_at": "2026-12-02T01:59:46+00:00",
+    "audited_at": "2027-01-01T14:53:08+00:00",
     "normalized_doi": "10.7910/DVN/KRD1VS",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -13,17 +13,17 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 9,
-    "total_size_mb": 7823.44,
-    "file_extensions": ".csv, .py, .xz",
-    "is_restricted": true,
+    "verified_repo": "DataCite (Harvard Dataverse)",
+    "file_count": null,
+    "total_size_mb": null,
+    "file_extensions": "",
+    "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 760,
-    "downloads_unique": 155,
-    "views_total": 3324,
-    "downloads_metric_source": "Dataverse Make Data Count",
-    "repo_license": "CC BY-NC 4.0",
+    "downloads_total": 141,
+    "downloads_unique": null,
+    "views_total": 1567,
+    "downloads_metric_source": "DataCite usage",
+    "repo_license": null,
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
     "datacite_citations": 1,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:59:44+00:00",
+      "checked_at": "2027-01-01T14:52:38+00:00",
       "error": null
     }
   ],
@@ -58,25 +58,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/KRD1VS",
-    "version_state": "RELEASED",
-    "license": "CC BY-NC 4.0",
-    "file_count": 9,
-    "restricted_file_count": 9,
-    "restricted": true,
-    "partially_restricted": false,
-    "total_size_mb": 7823.44,
-    "file_extensions": [
-      ".csv",
-      ".py",
-      ".xz"
-    ],
-    "terms_of_access": true,
-    "downloadsTotal": 760,
-    "viewsTotal": 3324,
-    "downloadsUnique": 155
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

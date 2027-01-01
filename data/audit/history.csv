@@ -619,3 +619,127 @@ audited_at,paper_id,year,any_url_alive,primary_url_status,downloads_total
 2026-12-02T02:01:49+00:00,2026_61552_egglestonc_0c109e,2026,True,Alive,8740.0
 2026-12-02T02:01:49+00:00,2026_61592_brownm_1bb9a6,2026,True,Restricted / forbidden (403),
 2026-12-02T02:01:51+00:00,2026_61717_safdarifesaghandisz_e07c9a,2026,True,Alive,86.0
+2027-01-01T14:49:47+00:00,2020_tborck_aaai_arslanf_1109_6d06df,2020,False,Restricted / forbidden (403),6801.0
+2027-01-01T14:50:20+00:00,2020_tborck_aaai_baumgartner_1087_596952,2020,False,Restricted / forbidden (403),6046.0
+2027-01-01T14:49:50+00:00,2020_tborck_aaai_baumgartner_1116_c0d992,2020,True,Restricted / forbidden (403),69863.0
+2027-01-01T14:50:17+00:00,2020_tborck_aaai_calisir_1025_8d91fb,2020,True,Alive,470.0
+2027-01-01T14:49:52+00:00,2020_tborck_aaai_daie_1030_308d25,2020,False,Restricted / forbidden (403),1735.0
+2027-01-01T14:49:56+00:00,2020_tborck_aaai_jokubauskaitee_1061_8ed68b,2020,False,Restricted / forbidden (403),144632.0
+2027-01-01T14:50:24+00:00,2020_tborck_aaai_kawakami_1098_0fa521,2020,True,Alive,70.0
+2027-01-01T14:50:20+00:00,2020_tborck_aaai_mitrevski_1063_c887da,2020,False,Restricted / forbidden (403),1367.0
+2027-01-01T14:50:26+00:00,2020_tborck_aaai_papasavvaa_1099_49edfa,2020,False,Restricted / forbidden (403),49742.0
+2027-01-01T14:50:26+00:00,2020_tborck_aaai_pintera_1003_c34832,2020,False,Restricted / forbidden (403),1293.0
+2027-01-01T14:50:28+00:00,2020_tborck_aaai_reis_1095_1_4c5ee7,2020,False,Restricted / forbidden (403),786.0
+2027-01-01T14:50:29+00:00,2020_tborck_aaai_tekumallar_1036_200fe8,2020,True,Restricted / forbidden (403),322.0
+2027-01-01T14:50:32+00:00,2021_01007_icwsm_abilova_a8f0e3,2021,True,Alive,0.0
+2027-01-01T14:50:34+00:00,2021_01019_icwsm_valentimr_3f02c8,2021,False,Restricted / forbidden (403),641.0
+2027-01-01T14:50:34+00:00,2021_01020_icwsm_prabhakart_5002a9,2021,False,Restricted / forbidden (403),182.0
+2027-01-01T14:51:01+00:00,2021_01023_icwsm_alamf_c1d63a,2021,True,Alive,211.0
+2027-01-01T14:50:37+00:00,2021_01026_icwsm_hortaribeirom_94e3ef,2021,False,Restricted / forbidden (403),34650.0
+2027-01-01T14:51:03+00:00,2021_01035_icwsm_alamf_1997d7,2021,False,DNS / connection failure,
+2027-01-01T14:50:40+00:00,2021_01041_icwsm_elmast_ee2e9d,2021,False,Restricted / forbidden (403),2782.0
+2027-01-01T14:51:08+00:00,2021_01052_icwsm_alamf_75034a,2021,False,DNS / connection failure,
+2027-01-01T14:51:04+00:00,2021_01053_icwsm_duttah_8e97c7,2021,False,Restricted / forbidden (403),1366.0
+2027-01-01T14:51:06+00:00,2021_01055_icwsm_devernam_e3f331,2021,False,Restricted / forbidden (403),4759785.0
+2027-01-01T14:51:10+00:00,2021_01064_icwsm_consonnic_60681a,2021,False,Restricted / forbidden (403),7146.0
+2027-01-01T14:51:35+00:00,2021_01066_icwsm_budakc_4456f3,2021,True,Alive,42.0
+2027-01-01T14:51:10+00:00,2021_01067_icwsm_cortisk_3e881e,2021,False,Restricted / forbidden (403),63.0
+2027-01-01T14:51:11+00:00,2021_01068_icwsm_crawfordb_4d22a6,2021,False,Restricted / forbidden (403),136.0
+2027-01-01T14:53:32+00:00,2021_01074_icwsm_robertsh_33b05b,2021,True,Alive,57.0
+2027-01-01T14:51:13+00:00,2021_01075_icwsm_aliapouliosm_75fafe,2021,False,Restricted / forbidden (403),8588.0
+2027-01-01T14:51:16+00:00,2022_01010_icwsm_hofmannv_76d66c,2022,True,Restricted / forbidden (403),54900.0
+2027-01-01T14:51:19+00:00,2022_01012_icwsm_bensona_444a8b,2022,True,Restricted / forbidden (403),1487.0
+2027-01-01T14:51:21+00:00,2022_01015_icwsm_zhaoc_a5e8c5,2022,False,Restricted / forbidden (403),557.0
+2027-01-01T14:51:23+00:00,2022_01018_icwsm_lugeons_2f295a,2022,True,Alive,
+2027-01-01T14:51:53+00:00,2022_01021_icwsm_giovannim_15cc33,2022,True,Alive,
+2027-01-01T14:52:04+00:00,2022_01022_icwsm_guox_230eb8,2022,True,Alive,160.0
+2027-01-01T14:52:22+00:00,2022_01033_icwsm_steinert_threlkeldz_7525ab,2022,True,Alive,17.0
+2027-01-01T14:52:06+00:00,2022_01043_icwsm_meierf_6015a4,2022,False,Restricted / forbidden (403),7214.0
+2027-01-01T14:52:38+00:00,2022_01057_icwsm_hohns_65ae33,2022,True,Restricted / forbidden (403),233.0
+2027-01-01T14:52:51+00:00,2022_01065_icwsm_horneb_1f62b4,2022,True,Alive,121.0
+2027-01-01T14:53:08+00:00,2022_01066_icwsm_trujillom_d6e509,2022,True,Alive,141.0
+2027-01-01T14:52:54+00:00,2022_01080_icwsm_mekachera_a0f21a,2022,False,Restricted / forbidden (403),2158.0
+2027-01-01T14:52:56+00:00,2022_01085_icwsm_sharmas_a9d48e,2022,False,Restricted / forbidden (403),2310.0
+2027-01-01T14:52:56+00:00,2022_01096_icwsm_hamlettm_f47275,2022,True,Alive,
+2027-01-01T14:52:58+00:00,2022_01097_icwsm_dharawata_ce5c6c,2022,False,Dead (404),
+2027-01-01T14:52:59+00:00,2022_01098_icwsm_giorgis_4afa3b,2022,False,Dead (404),
+2027-01-01T14:53:01+00:00,2022_01100_icwsm_alvarezr_d6bfd5,2022,False,Restricted / forbidden (403),920.0
+2027-01-01T14:53:30+00:00,2022_01103_icwsm_aryaa_970794,2022,True,Alive,328.0
+2027-01-01T14:53:14+00:00,2022_01110_icwsm_singhals_0dfe7b,2022,False,Restricted / forbidden (403),3064.0
+2027-01-01T14:53:17+00:00,2022_01111_icwsm_s_90be70,2022,False,Restricted / forbidden (403),2870.0
+2027-01-01T14:53:41+00:00,2023_01002_icwsm_arnaouth_4741dc,2023,False,Restricted / forbidden (403),1873.0
+2027-01-01T14:53:32+00:00,2023_01003_icwsm_steffene_3d07ad,2023,False,Restricted / forbidden (403),501.0
+2027-01-01T14:53:36+00:00,2023_01017_icwsm_muy_672ab1,2023,True,Restricted / forbidden (403),1020.0
+2027-01-01T14:53:36+00:00,2023_01018_icwsm_ziliusk_e05427,2023,False,Restricted / forbidden (403),1752.0
+2027-01-01T14:54:07+00:00,2023_01026_icwsm_abdaljalils_59a4ec,2023,True,Alive,321.0
+2027-01-01T14:53:39+00:00,2023_01044_icwsm_yiliaws_319e74,2023,False,Restricted / forbidden (403),1887.0
+2027-01-01T14:53:44+00:00,2023_01050_icwsm_matsunos_f87599,2023,False,Restricted / forbidden (403),413.0
+2027-01-01T14:53:46+00:00,2023_01054_icwsm_gattoj_379f6d,2023,False,Restricted / forbidden (403),427.0
+2027-01-01T14:53:45+00:00,2023_01056_icwsm_pfefferj_068eef,2023,False,Restricted / forbidden (403),0.0
+2027-01-01T14:53:49+00:00,2023_01059_icwsm_gerardp_ebea8e,2023,False,Restricted / forbidden (403),1267.0
+2027-01-01T14:53:49+00:00,2023_01067_icwsm_dasm_15da2d,2023,True,Restricted / forbidden (403),11489.0
+2027-01-01T14:54:18+00:00,2023_01074_icwsm_perreaultb_4d525e,2023,True,Alive,15.0
+2027-01-01T14:54:18+00:00,2023_01085_icwsm_changr_5c0df4,2023,True,Alive,304.0
+2027-01-01T14:54:08+00:00,2023_01088_icwsm_chene_458e5e,2023,True,Alive,
+2027-01-01T14:54:10+00:00,2023_01090_icwsm_aiyappar_024185,2023,True,Alive,
+2027-01-01T14:54:16+00:00,2023_01095_icwsm_susannepohlj_c21e7d,2023,False,Restricted / forbidden (403),146.0
+2027-01-01T14:54:20+00:00,2024_41022_icwsm_ohn_17a4f7,2024,True,Alive,176.0
+2027-01-01T14:54:25+00:00,2024_41027_icwsm_mekachera_cda00a,2024,False,Restricted / forbidden (403),3687.0
+2027-01-01T14:54:21+00:00,2024_41028_icwsm_glasebachj_5debcc,2024,True,Restricted / forbidden (403),54.0
+2027-01-01T14:54:27+00:00,2024_41029_icwsm_piotp_beffb0,2024,True,Alive,5674.0
+2027-01-01T14:54:23+00:00,2024_41031_icwsm_dasp_a36461,2024,False,Restricted / forbidden (403),751.0
+2027-01-01T14:54:26+00:00,2024_41033_icwsm_lieba_f44437,2024,False,Restricted / forbidden (403),1911.0
+2027-01-01T14:54:28+00:00,2024_41040_icwsm_chenk_c3dd7b,2024,True,Alive,755.0
+2027-01-01T14:54:28+00:00,2024_41042_icwsm_ail_177c70,2024,False,Restricted / forbidden (403),94.0
+2027-01-01T14:54:57+00:00,2024_41045_icwsm_horneb_96c457,2024,True,Alive,300.0
+2027-01-01T14:54:58+00:00,2024_41048_icwsm_cascalheirac_8f4574,2024,True,Alive,74.0
+2027-01-01T14:54:32+00:00,2024_41065_icwsm_gambettia_b442fa,2024,True,Restricted / forbidden (403),2775.0
+2027-01-01T14:55:01+00:00,2024_41071_icwsm_shaym_9daa1f,2024,True,Alive,43.0
+2027-01-01T14:55:00+00:00,2024_41077_icwsm_romanos_1bcb13,2024,False,Restricted / forbidden (403),509.0
+2027-01-01T14:55:03+00:00,2024_41080_icwsm_patelj_4895c5,2024,True,Restricted / forbidden (403),1061.0
+2027-01-01T14:55:03+00:00,2024_41082_icwsm_jangrah_b6a062,2024,True,Alive,357.0
+2027-01-01T14:55:04+00:00,2024_41084_icwsm_shangl_ba6d42,2024,False,Restricted / forbidden (403),65.0
+2027-01-01T14:55:08+00:00,2024_41087_icwsm_chenx_a8eb41,2024,False,Restricted / forbidden (403),955.0
+2027-01-01T14:55:14+00:00,2025_31007_icwsm_mitrovicdankulovm_a4b8e3,2025,False,Restricted / forbidden (403),20135.0
+2027-01-01T14:55:33+00:00,2025_31017_icwsm_bisianis_5512fb,2025,True,Alive,29.0
+2027-01-01T14:55:13+00:00,2025_31029_icwsm_seckino_db19a8,2025,False,Restricted / forbidden (403),49738.0
+2027-01-01T14:55:17+00:00,2025_31031_icwsm_guritaa_46de6b,2025,False,Restricted / forbidden (403),48.0
+2027-01-01T14:55:17+00:00,2025_31042_icwsm_gilderslevep_b5a828,2025,True,Restricted / forbidden (403),430.0
+2027-01-01T14:55:19+00:00,2025_31048_icwsm_naj_75161f,2025,False,Restricted / forbidden (403),1960.0
+2027-01-01T14:55:19+00:00,2025_31050_icwsm_suwailehr_6e81b6,2025,True,Alive,1240.0
+2027-01-01T14:55:21+00:00,2025_31051_icwsm_mayera_d9a6e9,2025,False,Restricted / forbidden (403),0.0
+2027-01-01T14:55:24+00:00,2025_31054_icwsm_seidenbergers_273d24,2025,True,Alive,36.0
+2027-01-01T14:55:28+00:00,2025_31069_icwsm_gangopadhyays_3c45cf,2025,True,Restricted / forbidden (403),
+2027-01-01T14:55:30+00:00,2025_31071_icwsm_jow_3b1568,2025,False,Restricted / forbidden (403),904.0
+2027-01-01T14:55:30+00:00,2025_31079_icwsm_bawaa_928576,2025,True,Alive,0.0
+2027-01-01T14:55:34+00:00,2025_31080_icwsm_alherakih_0702b8,2025,False,Restricted / forbidden (403),1070.0
+2027-01-01T14:55:35+00:00,2025_31093_icwsm_yey_3a5b33,2025,True,Restricted / forbidden (403),142.0
+2027-01-01T14:55:45+00:00,2025_31094_icwsm_brosv_357b01,2025,False,Request error,0.0
+2027-01-01T14:55:36+00:00,2025_31095_icwsm_pehlivanz_18baa0,2025,True,Alive,
+2027-01-01T14:55:38+00:00,2025_31096_icwsm_pehlivanz_7b0493,2025,True,Alive,
+2027-01-01T14:55:36+00:00,2025_31097_icwsm_elsaftyh_742b1f,2025,False,No dataset link,
+2027-01-01T14:55:39+00:00,2025_31104_icwsm_hagarn_d70c86,2025,True,Dead (404),
+2027-01-01T14:55:42+00:00,2025_31107_icwsm_haouarif_f61f85,2025,False,Restricted / forbidden (403),97.0
+2027-01-01T14:56:08+00:00,2025_31109_icwsm_bochenekj_469d03,2025,True,Alive,171.0
+2027-01-01T14:55:45+00:00,2025_31126_icwsm_kireevk_1_ebcc6e,2025,False,Restricted / forbidden (403),1144.0
+2027-01-01T14:55:47+00:00,2025_31127_icwsm_cooko_bd7a95,2025,False,Restricted / forbidden (403),814.0
+2027-01-01T14:55:48+00:00,2025_51200_icwsm_handzlikd_355c92,2025,False,Restricted / forbidden (403),1491.0
+2027-01-01T14:55:49+00:00,2026_61011_schaferk_500b20,2026,False,Restricted / forbidden (403),11.0
+2027-01-01T14:56:20+00:00,2026_61013_vermap_a42350,2026,True,Alive,17.0
+2027-01-01T14:55:55+00:00,2026_61043_sherrattv_0fb719,2026,False,Restricted / forbidden (403),545.0
+2027-01-01T14:55:55+00:00,2026_61195_goncalvesa_e8a17a,2026,True,Alive,0.0
+2027-01-01T14:56:00+00:00,2026_61200_salettiz_b3775d,2026,True,Restricted / forbidden (403),54.0
+2027-01-01T14:56:02+00:00,2026_61209_cerullia_fa3a32,2026,False,Restricted / forbidden (403),1343.0
+2027-01-01T14:56:04+00:00,2026_61275_mischingerm_9a294d,2026,True,Restricted / forbidden (403),23.0
+2027-01-01T14:56:08+00:00,2026_61295_dossantosj_a1f635,2026,False,Restricted / forbidden (403),234.0
+2027-01-01T14:56:10+00:00,2026_61312_golovina_e0f835,2026,False,Restricted / forbidden (403),2638.0
+2027-01-01T14:56:13+00:00,2026_61332_yaor_5edccd,2026,True,Alive,418.0
+2027-01-01T14:56:11+00:00,2026_61339_avrama_ce3fb9,2026,True,Alive,758.0
+2027-01-01T14:56:14+00:00,2026_61388_al_mohannadia_3f74c2,2026,False,Restricted / forbidden (403),440.0
+2027-01-01T14:56:15+00:00,2026_61440_bermejof_61d436,2026,False,Restricted / forbidden (403),885.0
+2027-01-01T14:56:17+00:00,2026_61448_led_e57cbd,2026,True,Alive,
+2027-01-01T14:56:16+00:00,2026_61500_urmana_431c1b,2026,True,Alive,6812.0
+2027-01-01T14:56:19+00:00,2026_61503_matosb_d46e19,2026,True,Restricted / forbidden (403),501.0
+2027-01-01T14:56:20+00:00,2026_61552_egglestonc_0c109e,2026,False,Restricted / forbidden (403),9869.0
+2027-01-01T14:56:49+00:00,2026_61592_brownm_1bb9a6,2026,True,Restricted / forbidden (403),
+2027-01-01T14:56:26+00:00,2026_61717_safdarifesaghandisz_e07c9a,2026,True,Restricted / forbidden (403),94.0

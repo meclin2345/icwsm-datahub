@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2022_01021_icwsm_giovannim_15cc33",
     "year": 2022,
-    "audited_at": "2026-12-02T01:59:41+00:00",
+    "audited_at": "2027-01-01T14:51:53+00:00",
     "normalized_doi": "10.7910/DVN/NZUMZG",
     "doi_resolves": true,
     "n_urls_checked": 2,
@@ -13,17 +13,17 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 1160,
-    "total_size_mb": 1353.65,
-    "file_extensions": ".csv, .txt",
+    "verified_repo": "GitHub",
+    "file_count": null,
+    "total_size_mb": 552.07,
+    "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 9396,
-    "downloads_unique": 100,
-    "views_total": 12120,
-    "downloads_metric_source": "Dataverse Make Data Count",
-    "repo_license": "CC0 1.0",
+    "downloads_total": null,
+    "downloads_unique": null,
+    "views_total": null,
+    "downloads_metric_source": null,
+    "repo_license": "CC0-1.0",
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
     "datacite_citations": 0,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:59:38+00:00",
+      "checked_at": "2027-01-01T14:51:23+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:59:38+00:00",
+      "checked_at": "2027-01-01T14:51:23+00:00",
       "error": null
     }
   ],
@@ -71,24 +71,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/NZUMZG",
-    "version_state": "RELEASED",
-    "license": "CC0 1.0",
-    "file_count": 1160,
-    "restricted_file_count": 0,
-    "restricted": false,
-    "partially_restricted": false,
-    "total_size_mb": 1353.65,
-    "file_extensions": [
-      ".csv",
-      ".txt"
-    ],
-    "terms_of_access": false,
-    "downloadsTotal": 9396,
-    "viewsTotal": 12120,
-    "downloadsUnique": 100
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

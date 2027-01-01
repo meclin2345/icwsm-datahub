@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2025_31094_icwsm_brosv_357b01",
     "year": 2025,
-    "audited_at": "2026-12-02T02:01:24+00:00",
+    "audited_at": "2027-01-01T14:55:45+00:00",
     "normalized_doi": "10.34777/6w61-tn46",
     "doi_resolves": false,
     "n_urls_checked": 2,
     "any_url_alive": false,
     "primary_url": "https://doi.org/10.34777/6w61-tn46",
-    "primary_url_status": "Dead (404)",
-    "primary_resolved_url": "https://www.idiap.ch/en/dataset/suisse-romande-news-dataset",
+    "primary_url_status": "Request error",
+    "primary_resolved_url": null,
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -42,29 +42,29 @@
   "url_checks": [
     {
       "url": "https://doi.org/10.34777/6w61-tn46",
-      "resolved_url": "https://www.idiap.ch/en/dataset/suisse-romande-news-dataset",
-      "http_status": 404,
-      "category": "Dead (404)",
+      "resolved_url": null,
+      "http_status": null,
+      "category": "Request error",
       "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:18+00:00",
-      "error": null
+      "content_type": null,
+      "checked_at": "2027-01-01T14:55:33+00:00",
+      "error": "Exceeded 30 redirects."
     },
     {
       "url": "https://www.idiap.ch/en/scientific-research/data/suisse-romande-news-datasetthat",
-      "resolved_url": "https://www.idiap.ch/en/dataset/suisse-romande-news-datasetthat",
-      "http_status": 404,
-      "category": "Dead (404)",
+      "resolved_url": null,
+      "http_status": null,
+      "category": "Request error",
       "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
-      "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:20+00:00",
-      "error": null
+      "content_type": null,
+      "checked_at": "2027-01-01T14:55:38+00:00",
+      "error": "Exceeded 30 redirects."
     }
   ],
   "zenodo": {

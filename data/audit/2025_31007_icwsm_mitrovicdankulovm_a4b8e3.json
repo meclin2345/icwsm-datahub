@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2025_31007_icwsm_mitrovicdankulovm_a4b8e3",
     "year": 2025,
-    "audited_at": "2026-12-02T02:01:05+00:00",
+    "audited_at": "2027-01-01T14:55:14+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://zenodo.org/records/14637314",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/14637314",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecords%2F14637314",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": ".md, .parquet",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 18198,
-    "downloads_unique": 12711,
-    "views_total": 5194,
+    "downloads_total": 20135,
+    "downloads_unique": 13768,
+    "views_total": 5619,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": false,
@@ -36,21 +36,21 @@
     "code_forks": 0,
     "code_archived": false,
     "code_last_push": "2025-06-19T07:04:52Z",
-    "dead_link_in_wayback": null,
+    "dead_link_in_wayback": false,
     "wayback_snapshot": null
   },
   "url_checks": [
     {
       "url": "https://zenodo.org/records/14637314",
-      "resolved_url": "https://zenodo.org/records/14637314",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecords%2F14637314",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:02+00:00",
+      "checked_at": "2027-01-01T14:55:03+00:00",
       "error": null
     }
   ],
@@ -68,21 +68,21 @@
       ".parquet"
     ],
     "stats_raw": {
-      "downloads": 18198,
-      "unique_downloads": 12711,
-      "views": 5194,
-      "unique_views": 4575,
-      "version_downloads": 10307,
-      "version_unique_downloads": 6352,
-      "version_unique_views": 3075,
-      "version_views": 3368
+      "downloads": 20135,
+      "unique_downloads": 13768,
+      "views": 5619,
+      "unique_views": 4985,
+      "version_downloads": 11256,
+      "version_unique_downloads": 6668,
+      "version_unique_views": 3243,
+      "version_views": 3538
     },
-    "downloads": 18198,
-    "unique_downloads": 12711,
-    "views": 5194,
-    "unique_views": 4575,
-    "version_downloads": 10307,
-    "version_unique_downloads": 6352,
+    "downloads": 20135,
+    "unique_downloads": 13768,
+    "views": 5619,
+    "unique_views": 4985,
+    "version_downloads": 11256,
+    "version_unique_downloads": 6668,
     "publication_date": "2025-01-13"
   },
   "dataverse": {
@@ -112,5 +112,9 @@
   "datacite": {
     "registered": false
   },
-  "wayback": null
+  "wayback": {
+    "archived": false,
+    "timestamp": null,
+    "snapshot_url": null
+  }
 }

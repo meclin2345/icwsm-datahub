@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2025_31095_icwsm_pehlivanz_18baa0",
     "year": 2025,
-    "audited_at": "2026-12-02T02:01:20+00:00",
+    "audited_at": "2027-01-01T14:55:36+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
@@ -32,8 +32,8 @@
     "code_url": "https://github.com/networkdynamics/pytok",
     "code_url_status": "Alive",
     "code_url_alive": true,
-    "code_stars": 180,
-    "code_forks": 24,
+    "code_stars": 184,
+    "code_forks": 25,
     "code_archived": false,
     "code_last_push": "2026-11-05T22:40:24Z",
     "dead_link_in_wayback": null,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html",
-      "checked_at": "2026-12-02T02:01:18+00:00",
+      "checked_at": "2027-01-01T14:55:34+00:00",
       "error": null
     }
   ],
@@ -72,8 +72,8 @@
   "github_code": {
     "found": true,
     "repo": "MEOMcGill/pytok",
-    "stars": 180,
-    "forks": 24,
+    "stars": 184,
+    "forks": 25,
     "archived": false,
     "disabled": false,
     "pushed_at": "2026-11-05T22:40:24Z",

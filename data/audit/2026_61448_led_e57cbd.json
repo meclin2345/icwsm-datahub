@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2026_61448_led_e57cbd",
     "year": 2026,
-    "audited_at": "2026-12-02T02:01:46+00:00",
+    "audited_at": "2027-01-01T14:56:17+00:00",
     "normalized_doi": "10.34740/kaggle/dsv/14510064",
     "doi_resolves": true,
     "n_urls_checked": 2,
@@ -50,7 +50,7 @@
       "account_required": true,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:44+00:00",
+      "checked_at": "2027-01-01T14:56:14+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:44+00:00",
+      "checked_at": "2027-01-01T14:56:14+00:00",
       "error": null
     }
   ],

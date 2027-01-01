@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2026_61295_dossantosj_a1f635",
     "year": 2026,
-    "audited_at": "2026-12-02T02:01:41+00:00",
+    "audited_at": "2027-01-01T14:56:08+00:00",
     "normalized_doi": "10.5281/zenodo.18190030",
-    "doi_resolves": true,
+    "doi_resolves": false,
     "n_urls_checked": 2,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://doi.org/10.5281/zenodo.18190030",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/18190030",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Fdoi%2F10.5281%2Fzenodo.18190030",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": ".csv, .ipynb, .py",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 195,
-    "downloads_unique": 171,
-    "views_total": 325,
+    "downloads_total": 234,
+    "downloads_unique": 210,
+    "views_total": 361,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": true,
@@ -36,34 +36,34 @@
     "code_forks": null,
     "code_archived": null,
     "code_last_push": null,
-    "dead_link_in_wayback": null,
-    "wayback_snapshot": null
+    "dead_link_in_wayback": true,
+    "wayback_snapshot": "http://web.archive.org/web/20260607080910/https://zenodo.org/records/18190030"
   },
   "url_checks": [
     {
       "url": "https://doi.org/10.5281/zenodo.18190030",
-      "resolved_url": "https://zenodo.org/records/18190030",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Fdoi%2F10.5281%2Fzenodo.18190030",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:36+00:00",
+      "checked_at": "2027-01-01T14:56:04+00:00",
       "error": null
     },
     {
       "url": "https://zenodo.org/records/18190030",
-      "resolved_url": "https://zenodo.org/records/18190030",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecords%2F18190030",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:36+00:00",
+      "checked_at": "2027-01-01T14:56:05+00:00",
       "error": null
     }
   ],
@@ -82,21 +82,21 @@
       ".py"
     ],
     "stats_raw": {
-      "downloads": 195,
-      "unique_downloads": 171,
-      "views": 325,
-      "unique_views": 291,
-      "version_downloads": 171,
-      "version_unique_downloads": 159,
-      "version_unique_views": 258,
-      "version_views": 285
+      "downloads": 234,
+      "unique_downloads": 210,
+      "views": 361,
+      "unique_views": 326,
+      "version_downloads": 210,
+      "version_unique_downloads": 198,
+      "version_unique_views": 290,
+      "version_views": 318
     },
-    "downloads": 195,
-    "unique_downloads": 171,
-    "views": 325,
-    "unique_views": 291,
-    "version_downloads": 171,
-    "version_unique_downloads": 159,
+    "downloads": 234,
+    "unique_downloads": 210,
+    "views": 361,
+    "unique_views": 326,
+    "version_downloads": 210,
+    "version_unique_downloads": 198,
     "publication_date": "2026-01-12"
   },
   "dataverse": {
@@ -124,5 +124,9 @@
     "citations": 0,
     "registered_year": "2026"
   },
-  "wayback": null
+  "wayback": {
+    "archived": true,
+    "timestamp": "20260607080910",
+    "snapshot_url": "http://web.archive.org/web/20260607080910/https://zenodo.org/records/18190030"
+  }
 }

@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2022_01018_icwsm_lugeons_2f295a",
     "year": 2022,
-    "audited_at": "2026-12-02T01:59:39+00:00",
+    "audited_at": "2027-01-01T14:51:23+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:59:37+00:00",
+      "checked_at": "2027-01-01T14:51:21+00:00",
       "error": null
     }
   ],
@@ -69,7 +69,7 @@
   "github_data": {
     "found": true,
     "repo": "epfl-dlab/homepage2vec",
-    "stars": 48,
+    "stars": 49,
     "forks": 5,
     "archived": false,
     "disabled": false,

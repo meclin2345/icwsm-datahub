@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01066_icwsm_budakc_4456f3",
     "year": 2021,
-    "audited_at": "2026-12-02T01:59:21+00:00",
+    "audited_at": "2027-01-01T14:51:35+00:00",
     "normalized_doi": "10.7910/DVN/LWMYAD",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -13,17 +13,17 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 3,
-    "total_size_mb": 127.14,
-    "file_extensions": ".csv, .txt",
+    "verified_repo": "DataCite (Harvard Dataverse)",
+    "file_count": null,
+    "total_size_mb": null,
+    "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 105,
-    "downloads_unique": 47,
-    "views_total": 1042,
-    "downloads_metric_source": "Dataverse Make Data Count",
-    "repo_license": "CC0 1.0",
+    "downloads_total": 42,
+    "downloads_unique": null,
+    "views_total": 222,
+    "downloads_metric_source": "DataCite usage",
+    "repo_license": null,
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
     "datacite_citations": 0,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:59:20+00:00",
+      "checked_at": "2027-01-01T14:51:06+00:00",
       "error": null
     }
   ],
@@ -58,24 +58,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/LWMYAD",
-    "version_state": "RELEASED",
-    "license": "CC0 1.0",
-    "file_count": 3,
-    "restricted_file_count": 0,
-    "restricted": false,
-    "partially_restricted": false,
-    "total_size_mb": 127.14,
-    "file_extensions": [
-      ".csv",
-      ".txt"
-    ],
-    "terms_of_access": false,
-    "downloadsTotal": 105,
-    "viewsTotal": 1042,
-    "downloadsUnique": 47
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

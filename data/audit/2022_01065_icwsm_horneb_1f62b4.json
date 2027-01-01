@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2022_01065_icwsm_horneb_1f62b4",
     "year": 2022,
-    "audited_at": "2026-12-02T01:59:44+00:00",
+    "audited_at": "2027-01-01T14:52:51+00:00",
     "normalized_doi": "10.7910/DVN/GFE66K",
     "doi_resolves": true,
     "n_urls_checked": 1,
@@ -13,16 +13,16 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 0,
-    "total_size_mb": 0.0,
+    "verified_repo": "DataCite (Harvard Dataverse)",
+    "file_count": null,
+    "total_size_mb": null,
     "file_extensions": "",
     "is_restricted": false,
-    "files_empty": true,
-    "downloads_total": 622,
-    "downloads_unique": 130,
-    "views_total": 1516,
-    "downloads_metric_source": "Dataverse Make Data Count",
+    "files_empty": false,
+    "downloads_total": 121,
+    "downloads_unique": null,
+    "views_total": 489,
+    "downloads_metric_source": "DataCite usage",
     "repo_license": null,
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:59:43+00:00",
+      "checked_at": "2027-01-01T14:52:22+00:00",
       "error": null
     }
   ],
@@ -58,21 +58,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/GFE66K",
-    "version_state": null,
-    "license": null,
-    "file_count": 0,
-    "restricted_file_count": 0,
-    "restricted": false,
-    "partially_restricted": false,
-    "total_size_mb": 0.0,
-    "file_extensions": [],
-    "terms_of_access": false,
-    "downloadsTotal": 622,
-    "viewsTotal": 1516,
-    "downloadsUnique": 130
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

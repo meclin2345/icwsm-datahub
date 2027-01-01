@@ -2,14 +2,14 @@
   "summary": {
     "paper_id": "2021_01064_icwsm_consonnic_60681a",
     "year": 2021,
-    "audited_at": "2026-12-02T01:59:20+00:00",
+    "audited_at": "2027-01-01T14:51:10+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 1,
-    "any_url_alive": true,
+    "any_url_alive": false,
     "primary_url": "https://zenodo.org/record/4027465",
-    "primary_url_status": "Alive",
-    "primary_resolved_url": "https://zenodo.org/records/4027465",
+    "primary_url_status": "Restricted / forbidden (403)",
+    "primary_resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F4027465",
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
@@ -19,9 +19,9 @@
     "file_extensions": ".csv",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 6985,
-    "downloads_unique": 4835,
-    "views_total": 2749,
+    "downloads_total": 7146,
+    "downloads_unique": 4996,
+    "views_total": 2788,
     "downloads_metric_source": "Zenodo stats",
     "repo_license": "cc-by-4.0",
     "datacite_registered": false,
@@ -36,21 +36,21 @@
     "code_forks": null,
     "code_archived": null,
     "code_last_push": null,
-    "dead_link_in_wayback": null,
-    "wayback_snapshot": null
+    "dead_link_in_wayback": true,
+    "wayback_snapshot": "http://web.archive.org/web/20210514074347/https://zenodo.org/record/4027465"
   },
   "url_checks": [
     {
       "url": "https://zenodo.org/record/4027465",
-      "resolved_url": "https://zenodo.org/records/4027465",
-      "http_status": 200,
-      "category": "Alive",
-      "alive": true,
+      "resolved_url": "https://zenodo.org/.within.website/?redir=%2Frecord%2F4027465",
+      "http_status": 403,
+      "category": "Restricted / forbidden (403)",
+      "alive": false,
       "login_wall": false,
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:59:18+00:00",
+      "checked_at": "2027-01-01T14:51:04+00:00",
       "error": null
     }
   ],
@@ -67,21 +67,21 @@
       ".csv"
     ],
     "stats_raw": {
-      "downloads": 6985,
-      "unique_downloads": 4835,
-      "views": 2749,
-      "unique_views": 2313,
-      "version_downloads": 6983,
-      "version_unique_downloads": 4833,
-      "version_unique_views": 2310,
-      "version_views": 2746
+      "downloads": 7146,
+      "unique_downloads": 4996,
+      "views": 2788,
+      "unique_views": 2350,
+      "version_downloads": 7144,
+      "version_unique_downloads": 4994,
+      "version_unique_views": 2347,
+      "version_views": 2785
     },
-    "downloads": 6985,
-    "unique_downloads": 4835,
-    "views": 2749,
-    "unique_views": 2313,
-    "version_downloads": 6983,
-    "version_unique_downloads": 4833,
+    "downloads": 7146,
+    "unique_downloads": 4996,
+    "views": 2788,
+    "unique_views": 2350,
+    "version_downloads": 7144,
+    "version_unique_downloads": 4994,
     "publication_date": "2020-09-14"
   },
   "dataverse": {
@@ -104,5 +104,9 @@
   "datacite": {
     "registered": false
   },
-  "wayback": null
+  "wayback": {
+    "archived": true,
+    "timestamp": "20210514074347",
+    "snapshot_url": "http://web.archive.org/web/20210514074347/https://zenodo.org/record/4027465"
+  }
 }

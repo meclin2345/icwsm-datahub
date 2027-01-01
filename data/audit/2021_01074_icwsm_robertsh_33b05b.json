@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2021_01074_icwsm_robertsh_33b05b",
     "year": 2021,
-    "audited_at": "2026-12-02T02:01:18+00:00",
+    "audited_at": "2027-01-01T14:53:32+00:00",
     "normalized_doi": "10.7910/DVN/4F7TZW",
     "doi_resolves": true,
     "n_urls_checked": 7,
@@ -13,17 +13,17 @@
     "login_wall": false,
     "account_required": false,
     "soft_404": false,
-    "verified_repo": "Dataverse",
-    "file_count": 3,
-    "total_size_mb": 1.43,
-    "file_extensions": ".csv",
+    "verified_repo": "DataCite (Harvard Dataverse)",
+    "file_count": null,
+    "total_size_mb": null,
+    "file_extensions": "",
     "is_restricted": false,
     "files_empty": false,
-    "downloads_total": 183,
-    "downloads_unique": 80,
-    "views_total": 894,
-    "downloads_metric_source": "Dataverse Make Data Count",
-    "repo_license": "CC0 1.0",
+    "downloads_total": 57,
+    "downloads_unique": null,
+    "views_total": 301,
+    "downloads_metric_source": "DataCite usage",
+    "repo_license": null,
     "datacite_registered": true,
     "datacite_publisher": "Harvard Dataverse",
     "datacite_citations": 0,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:59:24+00:00",
+      "checked_at": "2027-01-01T14:51:10+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-02T01:59:24+00:00",
+      "checked_at": "2027-01-01T14:51:10+00:00",
       "error": null
     },
     {
@@ -76,7 +76,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-12-02T01:59:24+00:00",
+      "checked_at": "2027-01-01T14:51:10+00:00",
       "error": "HTTPSConnectionPool(host='tools.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='tools.mediacl"
     },
     {
@@ -89,7 +89,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T01:59:52+00:00",
+      "checked_at": "2027-01-01T14:51:38+00:00",
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-12-02T01:59:53+00:00",
+      "checked_at": "2027-01-01T14:51:39+00:00",
       "error": "HTTPSConnectionPool(host='topics.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='topics.media"
     },
     {
@@ -115,7 +115,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-12-02T02:00:21+00:00",
+      "checked_at": "2027-01-01T14:52:07+00:00",
       "error": "HTTPSConnectionPool(host='explorer.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='explorer.m"
     },
     {
@@ -128,7 +128,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": null,
-      "checked_at": "2026-12-02T02:00:49+00:00",
+      "checked_at": "2027-01-01T14:52:35+00:00",
       "error": "HTTPSConnectionPool(host='sources.mediacloud.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sources.med"
     }
   ],
@@ -136,23 +136,9 @@
     "found": false
   },
   "dataverse": {
-    "found": true,
-    "instance": "https://dataverse.harvard.edu",
-    "pid": "doi:10.7910/DVN/4F7TZW",
-    "version_state": "RELEASED",
-    "license": "CC0 1.0",
-    "file_count": 3,
-    "restricted_file_count": 0,
-    "restricted": false,
-    "partially_restricted": false,
-    "total_size_mb": 1.43,
-    "file_extensions": [
-      ".csv"
-    ],
-    "terms_of_access": false,
-    "downloadsTotal": 183,
-    "viewsTotal": 894,
-    "downloadsUnique": 80
+    "found": false,
+    "api_status": 429,
+    "instance": "https://dataverse.harvard.edu"
   },
   "figshare": {
     "found": false

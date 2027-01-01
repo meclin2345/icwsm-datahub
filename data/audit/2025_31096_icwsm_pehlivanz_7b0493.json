@@ -2,7 +2,7 @@
   "summary": {
     "paper_id": "2025_31096_icwsm_pehlivanz_7b0493",
     "year": 2025,
-    "audited_at": "2026-12-02T02:01:22+00:00",
+    "audited_at": "2027-01-01T14:55:38+00:00",
     "normalized_doi": null,
     "doi_resolves": false,
     "n_urls_checked": 2,
@@ -50,7 +50,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html",
-      "checked_at": "2026-12-02T02:01:20+00:00",
+      "checked_at": "2027-01-01T14:55:35+00:00",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "account_required": false,
       "soft_404": false,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-02T02:01:21+00:00",
+      "checked_at": "2027-01-01T14:55:36+00:00",
       "error": null
     }
   ],
